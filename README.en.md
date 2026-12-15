@@ -1,7 +1,5 @@
 # Oneshot
 
-🇮🇹 [Italiano](README.md) · 🇬🇧 English
-
 ## Core rules
 
 A cooperative game for 3–6 players, about 30–45 minutes. Together you tell a story in the style of an adventure shonen manga (journeys, rivals, mentors, powers, tournaments) that passes through 5 fixed stages. You must reach the Epilogue before the Element deck runs out, or the editor cancels the series.
