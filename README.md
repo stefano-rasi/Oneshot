@@ -1,5 +1,7 @@
 # Oneshot
 
+🇮🇹 Italiano · 🇬🇧 [English](README.en.md)
+
 ## Regolamento base
 
 Gioco cooperativo per 3–6 giocatori, circa 30–45 minuti. Insieme raccontate una storia in stile manga shonen d'avventura (viaggi, rivali, maestri, poteri, tornei) che passa per 5 tappe fisse. Dovete arrivare all'Epilogo prima che finisca il mazzo Elementi, altrimenti l'editor cancella la serie.
