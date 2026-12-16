@@ -1,0 +1,93 @@
+name: Shonen
+milestones:
+  beginning:
+  - Il protagonista arriva in un posto nuovo
+  - Il protagonista scopre un potere che non controlla
+  - Il protagonista fa una promessa a qualcuno che se ne va
+  - Il protagonista perde tutto in un solo giorno
+  - Un incontro casuale stravolge la routine del protagonista
+  - Il protagonista viene scelto per qualcosa che non voleva
+  incident:
+  - Compare un rivale più forte in tutto
+  - Qualcuno a cui il protagonista tiene scompare
+  - Il protagonista entra in una competizione
+  - Si risveglia un'antica minaccia
+  - Il protagonista infrange una regola che non doveva
+  - Arriva un messaggio da qualcuno che non dovrebbe esistere
+  turning_point:
+  - Torna qualcuno che il protagonista credeva morto
+  - Un alleato si rivela un traditore
+  - Il protagonista perde il suo potere o la sua abilità
+  - Si scopre un legame segreto tra protagonista e nemico
+  - Il protagonista subisce una sconfitta schiacciante
+  - L'obiettivo era sbagliato fin dall'inizio
+  climax:
+  - Scontro finale con chi stava dietro a tutto
+  - Il protagonista deve scegliere tra due cose che ama
+  - Tutti gli alleati incontrati tornano ad aiutare
+  - Il protagonista supera il proprio limite
+  - Qualcuno si sacrifica
+  - La verità viene rivelata davanti a tutti
+  epilogue:
+  - Anni dopo, i personaggi si ritrovano nello stesso posto
+  - Il protagonista mantiene una promessa
+  - Rivale e protagonista si sfidano ancora, da amici
+  - Il protagonista parte per un nuovo viaggio
+  - La vita torna normale, ma qualcosa è cambiato per sempre
+  - Un'ultima tavola lascia intuire una nuova minaccia
+elements:
+  character:
+  - Il rivale arrogante
+  - Il maestro misterioso
+  - Il migliore amico chiassoso
+  - Il compagno che si unisce al viaggio
+  - Il nemico dal sorriso gentile
+  - Il fratello scomparso
+  - Il bambino con un segreto
+  - Il re tiranno
+  - L'organizzazione nell'ombra
+  - La squadra rivale
+  place:
+  - La nave
+  - L'isola che non è sulle mappe
+  - La taverna del porto
+  - Il villaggio di montagna
+  - Il deserto senza fine
+  - La città al neon
+  - Il festival estivo
+  - La stazione dell'ultimo treno
+  - Il ponte sul fiume
+  - La casa d'infanzia
+  object:
+  - La mappa incompleta
+  - Il manifesto con la taglia
+  - Il diario segreto
+  - La foto strappata
+  - Il ciondolo
+  - La lettera mai consegnata
+  - La maschera
+  - La chiave antica
+  - La medaglia
+  - Il vecchio orologio
+  event:
+  - L'esame di ammissione
+  - Il salto temporale
+  - Il risveglio dell'energia interiore
+  - Il sogno dichiarato davanti a tutti
+  - Flashback
+  - Malinteso
+  - Fuga
+  - Patto
+  - Sogno premonitore
+  - Tempesta
+  power:
+  - Un potere che ha un prezzo
+  - Copia le tecniche altrui
+  - Una forza sigillata nel corpo
+  - Diventa più forte quando protegge qualcuno
+  - Una tecnica proibita
+  - Un potere che nessuno ha mai visto
+  - Controlla un elemento della natura
+  - Un'arma che sceglie il suo padrone
+  - Legge le intenzioni degli avversari
+  - Un potere ereditato da un antenato

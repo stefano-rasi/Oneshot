@@ -1,0 +1,68 @@
+= Oneshot
+:lang: it
+
+[.lead]
+Gioco cooperativo per 3–6 giocatori, circa 30–45 minuti. Insieme raccontate una storia in stile manga shonen d'avventura (viaggi, rivali, maestri, poteri, tornei) che passa per 5 tappe fisse. Dovete arrivare all'Epilogo prima che finisca il mazzo Elementi, altrimenti l'editor cancella la serie.
+
+== Materiale
+
+* *Mazzo Milestone*: 30 carte neutre, 6 per ognuna delle 5 tappe (Inizio, Incidente, Svolta, Climax, Epilogo).
+* *Mazzo Elementi base*: 50 carte senza icona di 5 tipi (Personaggio, Luogo, Oggetto, Evento, Potere), 10 per tipo.
+* *Espansioni di genere*: 16 Elementi ciascuna (4 per tipo, per ora senza Poteri). Ogni carta porta l'icona del suo genere.
+
+Una carta *Potere* si gioca come le altre: chi la gioca la dà a un personaggio della storia (nuovo o già presente) e racconta come si manifesta.
+
+== Icone di genere
+
+L'icona serve a riconoscere e separare le carte dopo averle mescolate. Le carte del mazzo base non hanno icona.
+
+[cols="1,4",options="header"]
+|===
+| Icona | Genere
+| 🏫 | Scuola
+| ⚔️ | Combattimento
+| 🐉 | Isekai
+| 💕 | Romance
+|===
+
+== Preparazione
+
+. Scegliete le espansioni:
+** *solo base*: 50 Elementi;
+** *base + 1 espansione*: 66 Elementi;
+** *base + 2 espansioni*: 82 Elementi, ad esempio Scuola + Combattimento.
+. Mescolate insieme gli Elementi scelti. Ognuno pesca 5 carte.
+. Togliete carte dal mazzo Elementi in base alla difficoltà: nessuna (facile), 10 (normale), 20 (difficile). Con espansioni aggiungete 5 carte tolte per ogni espansione (normale) o 10 (difficile).
+. Dividete le Milestone per tappa in 5 mazzetti coperti e mescolateli.
+. Rivelate una Milestone Inizio: è l'obiettivo del primo capitolo. Comincia chi ha letto un manga più di recente.
+
+== Un capitolo
+
+. A turno, in senso orario, giochi una carta Elemento scoperta e racconti 1–3 frasi di storia che la usano.
+. Se non puoi o non vuoi giocare, scarta una carta e pescane una: il turno passa.
+. Quando ognuno ha giocato almeno una carta nel capitolo, al tuo turno puoi raccontare l'arrivo alla Milestone invece di giocare una carta. Se il tavolo la trova convincente, il capitolo si chiude.
+. Chi ha chiuso il capitolo pesca 2 Milestone della tappa successiva, ne sceglie una e la rivela. L'altra torna in fondo al suo mazzetto.
+. Tutti ripescano fino ad avere 5 carte. Il capitolo successivo comincia dal giocatore a sinistra di chi ha chiuso.
+
+== Fine della partita
+
+* *Vittoria*: chiudete il capitolo dell'Epilogo. La serie è un successo.
+* *Sconfitta*: il mazzo Elementi finisce prima. L'editor cancella la serie.
+
+== Regole di buon senso
+
+* La storia deve restare coerente con quanto già raccontato.
+* Una carta si può usare in modo libero o metaforico, purché il tavolo sia d'accordo.
+* In caso di dubbio decide la maggioranza; in caso di parità, chi ha il turno.
+
+== Varianti da provare in futuro
+
+Da provare una alla volta; quelle che funzionano diventano standard.
+
+. *Sottotrame segrete*: ognuno ha 1–2 obiettivi narrativi nascosti (es. "il rivale diventa un alleato") che valgono punti se si avverano.
+. *Milestone nascosta*: la Milestone del capitolo si rivela solo dopo che ognuno ha giocato una carta.
+. *Interruzioni*: carte Flashback e Onomatopea giocabili fuori turno per ribaltare la scena.
+. *Sondaggio dei lettori*: a fine capitolo si vota la "tavola migliore" e il vincitore prende punti popolarità.
+. *Altre espansioni*: 👻 Horror.
+. *Poteri nelle espansioni*: aggiungere 4 carte Potere a ogni espansione di genere.
+. *Milestone di genere*: qualche Milestone specifica per ogni espansione, da aggiungere ai mazzetti neutri.

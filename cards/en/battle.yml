@@ -1,0 +1,22 @@
+name: Battle
+elements:
+  character:
+  - The fallen knight
+  - The informant
+  - The mercenary
+  - The ruthless general
+  place:
+  - The tournament arena
+  - The ruins of a battle
+  - The secret base
+  - The dojo
+  object:
+  - The sealed sword
+  - The forbidden scroll
+  - The headband
+  - The eyepatch
+  event:
+  - Intensive training
+  - Fight
+  - Transformation
+  - A new enemy arrives

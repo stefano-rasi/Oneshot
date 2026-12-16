@@ -1,0 +1,22 @@
+name: Scuola
+elements:
+  character:
+  - La senpai
+  - Lo studente trasferito
+  - La presidente del consiglio studentesco
+  - Il professore svogliato
+  place:
+  - Il tetto della scuola
+  - La palestra dopo le lezioni
+  - L'aula del club
+  - L'infermeria
+  object:
+  - Il bento
+  - La lettera nell'armadietto
+  - La pagella
+  - Il distintivo del club
+  event:
+  - Gli esami
+  - La gita scolastica
+  - Il festival della scuola
+  - La punizione dopo le lezioni

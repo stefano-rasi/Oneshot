@@ -1,0 +1,60 @@
+.toolbar-view {
+    display: flex;
+
+    column-gap: 16px;
+
+    margin-bottom: 24px;
+
+    align-items: center;
+
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    .deck-buttons, .action-buttons {
+        gap: 4px;
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        align-items: center;
+
+        flex-direction: row;
+    }
+
+    .count {
+        color: var(--muted);
+
+        margin-right: 8px;
+
+        font-size: 14px;
+    }
+
+    .button {
+        padding: 6px 12px;
+
+        font-size: 14px;
+
+        cursor: pointer;
+
+        user-select: none;
+
+        border: 1px solid var(--border);
+        border-radius: 999px;
+
+        background-color: var(--surface);
+
+        &:hover {
+            background-color: var(--hover);
+        }
+
+        &.selected {
+            border-color: var(--ink);
+
+            color: var(--surface);
+
+            background-color: var(--ink);
+        }
+    }
+}

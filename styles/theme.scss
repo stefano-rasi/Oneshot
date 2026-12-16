@@ -1,0 +1,28 @@
+:root {
+    --sans-font: "Source Sans 3", "Segoe UI", sans-serif;
+    --serif-font: "Source Serif 4", Georgia, serif;
+
+    --text: hsl(0, 0%, 15%);
+    --muted: hsl(0, 0%, 55%);
+
+    --surface: white;
+    --desk: hsl(0, 0%, 96%);
+    --hover: hsl(0, 0%, 92%);
+    --selected: hsl(0, 0%, 87%);
+    --border: hsl(0, 0%, 84%);
+
+    --radius: 3mm;
+    --radius-small: 2mm;
+
+    --shadow: 0 1px 3px hsla(0, 0%, 0%, 0.06), 0 2px 8px hsla(0, 0%, 0%, 0.04);
+
+    --ink: hsl(0, 0%, 8%);
+
+    --milestone: var(--ink);
+
+    --character: hsl(350, 70%, 48%);
+    --place: hsl(150, 45%, 36%);
+    --object: hsl(38, 85%, 45%);
+    --event: hsl(210, 65%, 45%);
+    --power: hsl(275, 50%, 50%);
+}

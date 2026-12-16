@@ -1,0 +1,68 @@
+= Oneshot
+:lang: en
+
+[.lead]
+A cooperative game for 3–6 players, about 30–45 minutes. Together you tell a story in the style of an adventure shonen manga (journeys, rivals, mentors, powers, tournaments) that passes through 5 fixed stages. You must reach the Epilogue before the Element deck runs out, or the editor cancels the series.
+
+== Components
+
+* *Milestone deck*: 30 neutral cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
+* *Core Element deck*: 50 cards with no icon, in 5 types (Character, Place, Object, Event, Power), 10 of each.
+* *Genre expansions*: 16 Elements each (4 per type, no Powers for now). Every card carries the icon of its genre.
+
+A *Power* card is played like any other: whoever plays it gives it to a character in the story (new or already present) and describes how it shows itself.
+
+== Genre icons
+
+The icon lets you recognize and separate the cards after shuffling them together. Core deck cards have no icon.
+
+[cols="1,4",options="header"]
+|===
+| Icon | Genre
+| 🏫 | School
+| ⚔️ | Battle
+| 🐉 | Isekai
+| 💕 | Romance
+|===
+
+== Setup
+
+. Choose your expansions:
+** *core only*: 50 Elements;
+** *core + 1 expansion*: 66 Elements;
+** *core + 2 expansions*: 82 Elements, for example School + Battle.
+. Shuffle the chosen Elements together. Each player draws 5 cards.
+. Remove cards from the Element deck according to difficulty: none (easy), 10 (normal), 20 (hard). With expansions, remove 5 more cards per expansion (normal) or 10 more (hard).
+. Sort the Milestones by stage into 5 face-down piles and shuffle each pile.
+. Reveal a Beginning Milestone: it is the goal of the first chapter. The player who most recently read a manga goes first.
+
+== A chapter
+
+. Taking turns clockwise, you play an Element card face up and tell 1–3 sentences of story that use it.
+. If you can't or don't want to play, discard a card and draw one: your turn ends.
+. Once everyone has played at least one card in the chapter, on your turn you may narrate how the story reaches the Milestone instead of playing a card. If the table finds it convincing, the chapter ends.
+. Whoever closed the chapter draws 2 Milestones from the next stage, chooses one and reveals it. The other goes to the bottom of its pile.
+. Everyone draws back up to 5 cards. The next chapter starts with the player to the left of whoever closed the chapter.
+
+== End of the game
+
+* *Victory*: you close the Epilogue chapter. The series is a hit.
+* *Defeat*: the Element deck runs out first. The editor cancels the series.
+
+== Common sense rules
+
+* The story must stay consistent with what has already been told.
+* A card can be used freely or as a metaphor, as long as the table agrees.
+* When in doubt, the majority decides; on a tie, the player whose turn it is decides.
+
+== Variants to try
+
+Try them one at a time; the ones that work become standard.
+
+. *Secret subplots*: each player has 1–2 hidden story goals (e.g. "the rival becomes an ally") that score points if they come true.
+. *Hidden Milestone*: the chapter's Milestone is revealed only after everyone has played a card.
+. *Interruptions*: Flashback and Sound Effect cards that can be played out of turn to turn the scene around.
+. *Reader poll*: at the end of each chapter, vote for the "best page"; the winner earns popularity points.
+. *More expansions*: 👻 Horror.
+. *Powers in expansions*: add 4 Power cards to each genre expansion.
+. *Genre Milestones*: a few Milestones specific to each expansion, to add to the neutral piles.

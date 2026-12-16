@@ -1,0 +1,22 @@
+name: Isekai
+elements:
+  character:
+  - La divinità capricciosa
+  - La creatura mascotte
+  - L'eroe convocato prima del protagonista
+  - Il signore dei demoni stanco di combattere
+  place:
+  - La gilda degli avventurieri
+  - Il dungeon senza fondo
+  - Il tempio abbandonato
+  - La foresta proibita
+  object:
+  - La finestra di stato
+  - Il libro di incantesimi
+  - Il talismano
+  - Il cristallo del ritorno
+  event:
+  - La convocazione in un altro mondo
+  - La morte improvvisa nel vecchio mondo
+  - Il salto di livello
+  - Un ricordo del vecchio mondo

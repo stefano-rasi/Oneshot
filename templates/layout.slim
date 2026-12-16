@@ -1,0 +1,18 @@
+doctype html
+html lang=language
+  head
+    meta charset="utf-8"
+    meta name="viewport" content="width=device-width, initial-scale=1"
+    title Oneshot – #{locale['pages'][@page]}
+    link rel="stylesheet" href="/app.css"
+  body class="page-#{@page}"
+    nav.nav-view
+      .nav-title Oneshot
+      .nav-pages
+        - ['cards', 'list', 'guide'].each do |page|
+          a class=('selected' if page == @page) href=link("/#{page}") = locale['pages'][page]
+      .nav-languages
+        - Decks::LANGUAGES.each do |code|
+          a class=('selected' if code == language) href=link("/#{@page}", code) = code.upcase
+    main
+      == yield

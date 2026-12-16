@@ -1,0 +1,49 @@
+@page {
+    size: A4;
+
+    margin: 10mm;
+}
+
+@media print {
+    body {
+        background: none;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    .nav-view, .toolbar-view {
+        display: none;
+    }
+
+    // 3 × 3 cards per A4 page, touching, ready to cut.
+    .cards-view {
+        gap: 0;
+
+        grid-template-columns: repeat(3, 63mm);
+
+        .card {
+            box-shadow: none;
+
+            border-radius: 0;
+
+            outline: 0.1mm dashed hsl(0, 0%, 70%);
+
+            break-inside: avoid;
+
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact;
+        }
+    }
+
+    .list-view .deck, .guide-view {
+        padding: 0;
+
+        box-shadow: none;
+    }
+
+    .list-view .deck {
+        break-inside: avoid;
+    }
+}

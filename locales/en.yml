@@ -1,0 +1,25 @@
+name: English
+stages:
+  beginning: Beginning
+  incident: Incident
+  turning_point: Turning Point
+  climax: Climax
+  epilogue: Epilogue
+types:
+  character: Character
+  place: Place
+  object: Object
+  event: Event
+  power: Power
+kinds:
+  base: Base set
+  expansion: Expansion
+pages:
+  cards: Cards
+  list: List
+  guide: Guide
+milestone: Milestone
+milestones: Milestones
+elements: Elements
+all: All
+print: Print

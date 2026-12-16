@@ -1,0 +1,60 @@
+.nav-view {
+    top: 0;
+
+    z-index: 1;
+
+    position: sticky;
+
+    display: flex;
+
+    column-gap: 24px;
+
+    padding: 8px 24px;
+
+    align-items: center;
+
+    flex-direction: row;
+
+    border-bottom: 1px solid var(--border);
+
+    background-color: var(--surface);
+
+    .nav-title {
+        font-size: 18px;
+        font-weight: 800;
+
+        letter-spacing: 0.02em;
+    }
+
+    .nav-pages, .nav-languages {
+        display: flex;
+
+        column-gap: 4px;
+
+        flex-direction: row;
+    }
+
+    .nav-languages {
+        margin-left: auto;
+    }
+
+    a {
+        color: var(--text);
+
+        padding: 6px 12px;
+
+        font-size: 15px;
+
+        border-radius: 999px;
+
+        text-decoration: none;
+
+        &:hover {
+            background-color: var(--hover);
+        }
+
+        &.selected {
+            background-color: var(--selected);
+        }
+    }
+}

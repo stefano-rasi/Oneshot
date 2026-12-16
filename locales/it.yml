@@ -1,0 +1,25 @@
+name: Italiano
+stages:
+  beginning: Inizio
+  incident: Incidente
+  turning_point: Svolta
+  climax: Climax
+  epilogue: Epilogo
+types:
+  character: Personaggio
+  place: Luogo
+  object: Oggetto
+  event: Evento
+  power: Potere
+kinds:
+  base: Set base
+  expansion: Espansione
+pages:
+  cards: Carte
+  list: Lista
+  guide: Guida
+milestone: Milestone
+milestones: Milestone
+elements: Elementi
+all: Tutti
+print: Stampa

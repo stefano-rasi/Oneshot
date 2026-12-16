@@ -1,0 +1,22 @@
+name: Romance
+elements:
+  character:
+  - La rivale in amore
+  - L'amico d'infanzia
+  - Il finto fidanzato
+  - Chi non sa di essere amato
+  place:
+  - La spiaggia al tramonto
+  - L'osservatorio di notte
+  - La ruota panoramica
+  - Il caffè sotto casa
+  object:
+  - L'ombrello condiviso
+  - Il regalo fatto a mano
+  - La sciarpa dimenticata
+  - La promessa scritta da bambini
+  event:
+  - La confessione
+  - Il quasi bacio interrotto
+  - La pioggia di petali di ciliegio
+  - Lo scambio di corpi

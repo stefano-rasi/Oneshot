@@ -1,0 +1,22 @@
+name: Combattimento
+elements:
+  character:
+  - Il cavaliere decaduto
+  - L'informatore
+  - Il mercenario
+  - Il generale spietato
+  place:
+  - L'arena del torneo
+  - Le rovine di una battaglia
+  - La base segreta
+  - Il dojo
+  object:
+  - La spada sigillata
+  - Il rotolo proibito
+  - La fascia sulla fronte
+  - La benda sull'occhio
+  event:
+  - Allenamento intensivo
+  - Combattimento
+  - Trasformazione
+  - Arriva un nuovo nemico

@@ -1,0 +1,22 @@
+name: School
+elements:
+  character:
+  - The senpai
+  - The transfer student
+  - The student council president
+  - The lazy teacher
+  place:
+  - The school rooftop
+  - The gym after class
+  - The club room
+  - The nurse's office
+  object:
+  - The bento
+  - The letter in the locker
+  - The report card
+  - The club badge
+  event:
+  - Exams
+  - The school trip
+  - The school festival
+  - Detention after class

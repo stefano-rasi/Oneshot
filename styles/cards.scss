@@ -1,0 +1,9 @@
+.cards-view {
+    gap: 6mm;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, 63mm);
+
+    justify-content: center;
+}
