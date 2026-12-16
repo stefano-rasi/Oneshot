@@ -3,10 +3,7 @@ require 'uri'
 require 'sinatra'
 require 'asciidoctor'
 
-require_relative 'lib/decks'
-
-set :root, File.expand_path('..', __dir__)
-set :views, File.join(__dir__, 'templates')
+require_relative 'decks'
 
 helpers do
     def language
@@ -25,11 +22,11 @@ helpers do
         slim :guide
     end
 
-    # Italian is the default language, so it needs no parameter.
-    def link(path, language = self.language, deck: nil)
+    def link(path, language = self.language, deck: nil, compact: false)
         query = {}
 
         query['deck'] = deck if deck
+        query['compact'] = '1' if compact
         query['lang'] = language if language != Decks::LANGUAGES.first
 
         query.empty? ? path : "#{path}?#{URI.encode_www_form(query)}"
@@ -47,15 +44,11 @@ get '/cards' do
 
     @deck_id = params[:deck] if @decks.any? { |deck| deck['id'] == params[:deck] }
 
+    @compact = params[:compact] == '1'
+
     @groups = Decks.groups(@decks.select { |deck| @deck_id.nil? || deck['id'] == @deck_id }, locale)
 
     slim :cards
-end
-
-get '/cards.js' do
-    content_type 'application/javascript'
-
-    send_file File.join(__dir__, 'scripts', 'cards.js')
 end
 
 get '/list' do

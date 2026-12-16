@@ -1,13 +1,21 @@
 div class="card #{card['kind']} #{card['kind']}-#{card['group'].tr('_', '-')}"
   .card-header
-    span.card-label = card['label']
+    span.card-label
+      = card['label']
+
     - if card['step']
       span.card-steps
         - card['steps'].times do |index|
           span.card-step class=('done' if index < card['step'])
+
     - if card['deck']['icon']
-      span.card-icon = card['deck']['icon']
+      span.card-icon
+        = card['deck']['icon']
+
   .card-body
-    .card-title = card['text']
+    .card-title
+      = card['text']
+
   .card-footer
-    span.card-deck = card['deck']['name']
+    span.card-deck
+      = card['deck']['name']

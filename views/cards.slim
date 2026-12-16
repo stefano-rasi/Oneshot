@@ -1,0 +1,30 @@
+.toolbar-view
+  .deck-buttons
+    a.button class=('selected' unless @deck_id) href=link('/cards', compact: @compact)
+      = locale['all']
+
+    - @decks.each do |deck|
+      a.button class=('selected' if deck['id'] == @deck_id) href=link('/cards', deck: deck['id'], compact: @compact)
+        = [deck['icon'], deck['name']].compact.join(' ')
+
+  .action-buttons
+    span.count
+      = @groups.sum { |group| group['cards'].size }
+
+    a.button class=('selected' if @compact) href=link('/cards', deck: @deck_id, compact: !@compact)
+      = locale['compact']
+
+.cards-view class=('compact' if @compact)
+  - @groups.each do |group|
+    section class="cards-group #{group['kind']} #{group['kind']}-#{group['group'].tr('_', '-')}"
+      .cards-group-header
+        span.cards-group-deck
+          = [group['deck']['icon'], group['deck']['name']].compact.join(' ')
+        span.cards-group-label
+          = group['label']
+        span.cards-group-count
+          = group['cards'].size
+
+      .cards-group-cards
+        - group['cards'].each do |card|
+          == slim :card, locals: {card: card}
