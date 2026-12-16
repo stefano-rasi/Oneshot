@@ -30,6 +30,45 @@ module Decks
         end
     end
 
+    # The cards of the decks, grouped by deck and by stage or type.
+    def groups(decks, locale)
+        stages = locale['stages'].keys
+
+        decks.flat_map do |deck|
+            milestones = deck['milestones'].map do |stage, texts|
+                group(deck, 'milestone', stage, locale['stages'][stage], texts, stages.index(stage) + 1, stages.size)
+            end
+
+            elements = deck['elements'].map do |type, texts|
+                group(deck, 'element', type, locale['types'][type], texts)
+            end
+
+            milestones + elements
+        end
+    end
+
+    def group(deck, kind, group, label, texts, step = nil, steps = nil)
+        cards = texts.map do |text|
+            {
+                'deck' => deck,
+                'kind' => kind,
+                'group' => group,
+                'label' => label,
+                'text' => text,
+                'step' => step,
+                'steps' => steps
+            }
+        end
+
+        {
+            'deck' => deck,
+            'kind' => kind,
+            'group' => group,
+            'label' => label,
+            'cards' => cards
+        }
+    end
+
     # An AsciiDoc document with one file per language, like guide/it.adoc.
     def document(name, language)
         File.read(File.join(ROOT, name, "#{language}.adoc"), encoding: 'UTF-8')

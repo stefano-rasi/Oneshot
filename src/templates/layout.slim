@@ -13,6 +13,6 @@ html lang=language
           a class=('selected' if page == @page) href=link("/#{page}") = locale['pages'][page]
       .nav-languages
         - Decks::LANGUAGES.each do |code|
-          a class=('selected' if code == language) href=link("/#{@page}", code) = code.upcase
+          a class=('selected' if code == language) href=link("/#{@page}", code, deck: @deck_id) = code.upcase
     main
       == yield

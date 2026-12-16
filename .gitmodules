@@ -1,3 +1,0 @@
-[submodule "lib/view"]
-	path = src/lib/view
-	url = https://github.com/stefano-rasi/View.git

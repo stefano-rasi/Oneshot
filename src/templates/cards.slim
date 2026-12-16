@@ -1,5 +1,22 @@
-input#lang type="hidden" value=language
+.toolbar-view
+  .deck-buttons
+    a.button class=('selected' unless @deck_id) href=link('/cards') = locale['all']
+    - @decks.each do |deck|
+      a.button class=('selected' if deck['id'] == @deck_id) href=link('/cards', deck: deck['id']) = [deck['icon'], deck['name']].compact.join(' ')
+  .action-buttons
+    span.count = @groups.sum { |group| group['cards'].size }
+    .button#compact-button = locale['compact']
+    .button onclick="window.print()" = locale['print']
 
-#app
+.cards-view
+  - @groups.each do |group|
+    section class="cards-group #{group['kind']} #{group['kind']}-#{group['group'].tr('_', '-')}"
+      .cards-group-header
+        span.cards-group-deck = [group['deck']['icon'], group['deck']['name']].compact.join(' ')
+        span.cards-group-label = group['label']
+        span.cards-group-count = group['cards'].size
+      .cards-group-cards
+        - group['cards'].each do |card|
+          == slim :card, locals: {card: card}
 
-script src="/app.js"
+script src="/cards.js"
