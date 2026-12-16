@@ -73,10 +73,6 @@ module Decks
         read(language == LANGUAGES.first ? 'README.adoc' : "README.#{language}.adoc")
     end
 
-    def diary(language)
-        read("diary/#{language}.adoc")
-    end
-
     def read(path)
         File.read(File.join(ROOT, path), encoding: 'UTF-8')
     end

@@ -1,6 +1,5 @@
 = Oneshot
 :lang: en
-:diary: diary/en.adoc
 :names: names.yml
 
 [.lead]
@@ -103,7 +102,7 @@ The Element deck is not reshuffled: the more seasons you play, the more likely i
 
 == Keeping track of the story
 
-It helps if someone takes notes on the story while you play, even just as bullet points: who the protagonist is, what happens in each chapter, which promises and mysteries are still open. It helps you stay consistent and remember the series after the game. You can use the link:{diary}[Series diary], a template to copy or print.
+It helps if someone takes notes on the story while you play, even just as bullet points: who the protagonist is, what happens in each chapter, which promises and mysteries are still open. It helps you stay consistent and remember the series after the game.
 
 Whoever closes a chapter also gives it a title, in one sentence, as in manga: for example "Chapter 3: The promise on the bridge".
 
