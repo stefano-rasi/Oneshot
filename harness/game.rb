@@ -223,11 +223,39 @@ class Game
     end
 
     def suggested_name()
-        names = Decks.names['japanese']
+        pick_name('japanese', ['male', 'female'].sample)
+    end
 
-        gender = ['male', 'female'].sample
+    def pick_name(table, gender, used = [])
+        names = Decks.names[table]
 
-        {'gender' => gender, 'text' => "#{names[gender].sample} #{names['surname'].sample}"}
+        first = (names[gender] - used).sample
+
+        surname = (names['surname'] - used).sample
+
+        {'gender' => gender, 'table' => table, 'text' => "#{first} #{surname}"}
+    end
+
+    def used_words()
+        @state['log'].flat_map { |entry| [entry['text'], entry['title']] }.compact.join(' ').scan(/[[:alpha:]]+/)
+    end
+
+    def name_reserve()
+        used = used_words() + @state['name']['text'].split
+
+        reserve = [pick_name('japanese', 'female', used), pick_name('japanese', 'male', used)]
+
+        reserve << pick_name('fantasy', ['male', 'female'].sample, used) if @state['expansions'].include?('isekai')
+
+        reserve
+    end
+
+    def named(texts)
+        offered = @state.delete('reserve') || []
+
+        words = texts.compact.join(' ').scan(/[[:alpha:]]+/)
+
+        offered.select { |name| words.include?(name['text'].split.first) }
     end
 
     def difficulty()
@@ -241,7 +269,7 @@ class Game
         when 'cover'
             {'kind' => 'cover', 'player' => pending['queue'].first, 'inspiration' => pending['inspiration'], 'name' => @state['name']}
         when 'turn'
-            {'kind' => 'turn', 'player' => @state['turn'], 'options' => options()}
+            {'kind' => 'turn', 'player' => @state['turn'], 'options' => options(), 'names' => (@state['reserve'] ||= name_reserve())}
         when 'vote'
             {'kind' => 'vote', 'player' => pending['queue'].first, 'proposal' => pending['proposal']}
         when 'milestone'
@@ -333,17 +361,27 @@ class Game
             @state['chapter_plays'] += 1
             @state['chapter_players'] |= [player]
 
-            log('play', 'player' => player, 'card' => card, 'text' => story, 'editor' => action['card'] == 'editor')
+            entry = {'player' => player, 'card' => card, 'text' => story, 'editor' => action['card'] == 'editor'}
+
+            names = named([story])
+
+            entry['names'] = names unless names.empty?
+
+            log('play', entry)
 
             next_turn()
         when 'discard'
             card = hand.delete_at(index(action['card'], hand.size))
+
+            @state.delete('reserve')
 
             log('discard', 'player' => player, 'card' => card)
 
             draw(player) && next_turn()
         when 'draw'
             raise Invalid, 'hand is not empty' unless hand.empty?
+
+            @state.delete('reserve')
 
             log('draw', 'player' => player)
 
@@ -353,7 +391,9 @@ class Game
 
             proposal = {'player' => player, 'title' => text(action, 'title'), 'text' => text(action)}
 
-            log('proposal', proposal)
+            names = named([proposal['title'], proposal['text']])
+
+            log('proposal', names.empty? ? proposal : proposal.merge('names' => names))
 
             if solo?
                 close(player, proposal)

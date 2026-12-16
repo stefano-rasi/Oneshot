@@ -212,6 +212,13 @@ class AiPlayer
         lines << ''
         lines << task(game, request, locale)
 
+        if request['names']
+            names = request['names'].map { |name| "#{name['text']} (#{name['gender']}#{', born in the other world' if name['table'] == 'fantasy'})" }
+
+            lines << ''
+            lines << "Name reserve: #{names.join(', ')}. Use it only when the story truly needs a new character with a name. Prefer the characters already in the story, and never introduce a character just to use one of these names."
+        end
+
         lines.join("\n")
     end
 

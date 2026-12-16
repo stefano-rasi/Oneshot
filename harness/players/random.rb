@@ -34,7 +34,9 @@ class RandomPlayer
         elsif rand < 0.1
             {'action' => 'discard', 'card' => options['play'].sample}
         else
-            {'action' => 'play', 'card' => options['play'].sample, 'text' => '…'}
+            name = request['names'].sample['text'] if request['names'] && rand < 0.2
+
+            {'action' => 'play', 'card' => options['play'].sample, 'text' => ['…', name].compact.join(' ')}
         end
     end
 end

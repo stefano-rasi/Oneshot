@@ -52,6 +52,10 @@
 
     = entry['text']
 
+  - if entry['names']
+    p.harness-note
+      = "#{strings['new_character']}: #{entry['names'].map { |name| name['text'] }.join(', ')}"
+
 - when 'discard'
   p.harness-note
     = "#{player_name(entry['player'])} #{strings['discard']} "
@@ -71,6 +75,10 @@
       = entry['title']
 
     = entry['text']
+
+  - if entry['names']
+    p.harness-note
+      = "#{strings['new_character']}: #{entry['names'].map { |name| name['text'] }.join(', ')}"
 
 - when 'vote'
   p.harness-note

@@ -62,6 +62,7 @@ harness:
   genders:
     male: male
     female: female
+  new_character: New character
   setup: "Element deck: %{deck} cards (%{removed} removed for difficulty)"
   discard: discards
   draw: draws a card

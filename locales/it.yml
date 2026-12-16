@@ -62,6 +62,7 @@ harness:
   genders:
     male: maschile
     female: femminile
+  new_character: Nuovo personaggio
   setup: "Mazzo Elementi: %{deck} carte (%{removed} tolte per la difficoltà)"
   discard: scarta
   draw: pesca una carta
