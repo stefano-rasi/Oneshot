@@ -16,7 +16,7 @@ The rules are the same for both sets, and the genre expansions can be added to e
 
 Each base set contains:
 
-* *Milestone deck*: 30 cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
+* *Goal deck*: 30 cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
 * *Element deck*: 50 cards in 5 types (Character, Place, Object, Event, Power), 10 of each.
 
 Separately there are the *genre expansions*: 16 Elements each (4 per type, no Powers for now). Every card carries the icon of its genre.
@@ -48,8 +48,8 @@ The icon lets you recognize and separate the cards after shuffling them together
 ** *base set + 2 expansions*: 82 Elements, for example School + Battle.
 . Shuffle the chosen Elements together. Each player draws 5 cards.
 . Remove cards from the Element deck according to difficulty: none (easy), 10 (normal), 20 (hard). With expansions, remove 5 more cards per expansion (normal) or 10 more (hard).
-. Take the Milestones of the chosen base set, sort them by stage into 5 face-down piles and shuffle each pile.
-. Reveal a Beginning Milestone: it is the goal of the first chapter. The player who most recently read a manga goes first.
+. Take the Goals of the chosen base set, sort them by stage into 5 face-down piles and shuffle each pile.
+. Reveal a Beginning Goal: it is what the first chapter must reach. The player who most recently read a manga goes first.
 . Draw the cover together (see below), then the first player plays the first card.
 
 == The cover
@@ -65,14 +65,14 @@ Before the first turn, decide together who the protagonist is and where the stor
 * an important person in their life;
 * a secret.
 
-Go around at least once, then keep going until the table feels like starting. Before you begin, at least the protagonist's name and what they want must have been said. Nobody can contradict a detail already given, and the cover must leave room for the Beginning Milestone, not give it away.
+Go around at least once, then keep going until the table feels like starting. Before you begin, at least the protagonist's name and what they want must have been said. Nobody can contradict a detail already given, and the cover must leave room for the Beginning Goal, not give it away.
 
 == A chapter
 
 . Taking turns clockwise, you play an Element card face up and tell 1–3 sentences of story that use it.
 . If you can't or don't want to play, discard a card and draw one: your turn ends.
-. Once everyone has played at least one card in the chapter, on your turn you may narrate how the story reaches the Milestone instead of playing a card. If the table finds it convincing, the chapter ends.
-. Whoever closed the chapter draws 2 Milestones from the next stage, chooses one and reveals it. The other goes to the bottom of its pile.
+. Once everyone has played at least one card in the chapter, on your turn you may narrate how the story reaches the Goal instead of playing a card. If the table finds it convincing, the chapter ends.
+. Whoever closed the chapter draws 2 Goals from the next stage, chooses one and reveals it. The other goes to the bottom of its pile.
 . Everyone draws back up to 5 cards. The next chapter starts with the player to the left of whoever closed the chapter.
 
 == End of the game
@@ -89,10 +89,10 @@ If the Element deck runs out in the middle of a season, the editor cancels the s
 == A new season
 
 . Decide how much time has passed since the previous season. The protagonist and the world are the same, but they may have changed.
-. Whoever closed the Epilogue draws 2 Beginning Milestones, chooses one and reveals it. The other goes to the bottom of its pile.
+. Whoever closed the Epilogue draws 2 Beginning Goals, chooses one and reveals it. The other goes to the bottom of its pile.
 . Everyone draws back up to 5 cards and play resumes with the normal rules, starting with the player to the left of whoever closed it.
 
-The Element deck is not reshuffled: the more seasons you play, the more likely it is to run out before the Epilogue. Each Milestone pile has 6 cards, so a series can last up to 6 seasons.
+The Element deck is not reshuffled: the more seasons you play, the more likely it is to run out before the Epilogue. Each Goal pile has 6 cards, so a series can last up to 6 seasons.
 
 == Common sense rules
 
@@ -121,15 +121,15 @@ The normal rules apply, with these differences.
 
 . Choose the base set and expansions and shuffle the Elements as usual. Draw 5 cards.
 . Remove cards from the Element deck according to difficulty: 10 (easy), 20 (normal), 30 (hard).
-. Prepare the 5 Milestone piles and reveal a Beginning Milestone.
+. Prepare the 5 Goal piles and reveal a Beginning Goal.
 . *Cover*: turn over the top 3 cards of the Element deck for inspiration and write who the protagonist is and where the story takes place. You need at least the protagonist's name and what they want. Then put the 3 cards back at the bottom of the deck.
 
 === A chapter
 
-. At the start of the chapter, turn over the top card of the Element deck and place it next to the Milestone: it is the *editor's request*.
+. At the start of the chapter, turn over the top card of the Element deck and place it next to the Goal: it is the *editor's request*.
 . Each turn you play a card from your hand or the editor's request, and write 1–3 sentences of story that use it. If you can't or don't want to play, discard a card and draw one.
-. You may write how the story reaches the Milestone once you have played at least 3 cards in the chapter, including the editor's request. The chapter ends.
-. Draw 2 Milestones from the next stage, choose one and reveal it. The other goes to the bottom of its pile.
+. You may write how the story reaches the Goal once you have played at least 3 cards in the chapter, including the editor's request. The chapter ends.
+. Draw 2 Goals from the next stage, choose one and reveal it. The other goes to the bottom of its pile.
 . Draw back up to 5 cards.
 
 Instead of the table, you judge whether a card is used well. If you catch yourself cheating, raise the difficulty.
@@ -168,11 +168,11 @@ They apply to both expansions:
 Try them one at a time; the ones that work become standard.
 
 . *Secret subplots*: each player has 1–2 hidden story goals (e.g. "the rival becomes an ally") that score points if they come true.
-. *Hidden Milestone*: the chapter's Milestone is revealed only after everyone has played a card.
+. *Hidden Goal*: the chapter's Goal is revealed only after everyone has played a card.
 . *Interruptions*: Flashback and Sound Effect cards that can be played out of turn to turn the scene around.
 . *Reader poll*: at the end of each chapter, vote for the "best page"; the winner earns popularity points.
 . *More expansions*: 👻 Horror.
 . *Powers in expansions*: add 4 Power cards to each genre expansion.
-. *Genre Milestones*: a few Milestones specific to each expansion, to add to the base set piles.
-. *No clean endings* (Seinen): to close a chapter, whoever narrates reaching the Milestone must also say what is lost to get there (a person, a chance, an illusion).
+. *Genre Goals*: a few Goals specific to each expansion, to add to the base set piles.
+. *No clean endings* (Seinen): to close a chapter, whoever narrates reaching the Goal must also say what is lost to get there (a person, a chance, an illusion).
 . *Mid-series break*: at the start of each new season, shuffle half of the discards back into the Element deck, for even longer series.
