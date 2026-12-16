@@ -1,0 +1,80 @@
+.harness-new
+  form.harness-form method="post" action=link('/harness')
+    h2
+      = locale['harness']['new']
+
+    .harness-field
+      .harness-label
+        = locale['harness']['base']
+
+      .harness-options
+        - @decks.select { |deck| deck['kind'] == 'base' }.each_with_index do |deck, index|
+          label.button
+            input type="radio" name="base" value=deck['id'] checked=index.zero?
+
+            = [deck['icon'], deck['name']].compact.join(' ')
+
+    .harness-field
+      .harness-label
+        = locale['harness']['expansions']
+
+      .harness-options
+        - @decks.select { |deck| deck['kind'] == 'expansion' }.each do |deck|
+          label.button
+            input type="checkbox" name="expansions[]" value=deck['id']
+
+            = [deck['icon'], deck['name']].compact.join(' ')
+
+    .harness-field
+      .harness-label
+        = locale['harness']['difficulty']
+
+      .harness-options
+        - Game::DIFFICULTIES.each do |difficulty|
+          label.button
+            input type="radio" name="difficulty" value=difficulty checked=(difficulty == 'normal')
+
+            = locale['harness']['difficulties'][difficulty]
+
+    .harness-field
+      .harness-label
+        = locale['harness']['players']
+
+      .harness-seats
+        - Harness::SEATS.times do |seat|
+          label.harness-seat
+            span
+              = seat + 1
+
+            select name="seats[]"
+              option value=""
+                = locale['harness']['empty']
+
+              - @models.each do |model|
+                option value=model['id'] selected=(seat < 3)
+                  = model['name']
+
+    button.button.selected type="submit"
+      = locale['harness']['start']
+
+  section.harness-games
+    h2
+      = locale['harness']['games']
+
+    - if @games.empty?
+      p.harness-note
+        = locale['harness']['no_games']
+
+    - @games.each do |game|
+      a.harness-game href=link("/harness/#{game.id}")
+        span.harness-game-id
+          = game.id
+
+        span.harness-game-players
+          = game.players.map { |player| player['name'] }.join(', ')
+
+        span.harness-game-result
+          - if game.over?
+            = "#{locale['harness']['results'][game.state['result']]} · #{game.state['seasons_completed']}"
+          - else
+            = "#{locale['harness']['season']} #{game.state['season']} · #{locale['harness']['chapter']} #{game.state['chapter']}"

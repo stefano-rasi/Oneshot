@@ -1,0 +1,34 @@
+class RandomPlayer
+    def decide(game, request)
+        case request['kind']
+        when 'cover'
+            {'text' => '…'}
+        when 'turn'
+            turn(game, request)
+        when 'vote'
+            {'vote' => rand < 0.75}
+        when 'milestone'
+            {'choice' => rand(request['choices'].size), 'text' => '…'}
+        when 'season'
+            {'renew' => rand < 0.5}
+        when 'ending'
+            {'text' => '…'}
+        end
+    end
+
+    def turn(game, request)
+        options = request['options']
+
+        if options['close'] && rand < 0.5
+            {'action' => 'close', 'title' => '…', 'text' => '…'}
+        elsif options['editor'] && (options['play'].empty? || rand < 0.4)
+            {'action' => 'play', 'card' => 'editor', 'text' => '…'}
+        elsif options['draw']
+            {'action' => 'draw'}
+        elsif rand < 0.1
+            {'action' => 'discard', 'card' => options['play'].sample}
+        else
+            {'action' => 'play', 'card' => options['play'].sample, 'text' => '…'}
+        end
+    end
+end

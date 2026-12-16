@@ -1,0 +1,104 @@
+- strings = locale['harness']
+
+- case entry['kind']
+- when 'setup'
+  h2
+    = strings['cover']
+
+  p.harness-note
+    = format(strings['setup'], deck: entry['deck'], removed: entry['removed'])
+
+- when 'cover', 'ending'
+  p.harness-entry
+    span.harness-player
+      = player_name(entry['player'])
+
+    = entry['text']
+
+- when 'chapter'
+  h2
+    = "#{strings['season']} #{entry['season']} · #{strings['chapter']} #{entry['chapter']} · #{locale['stages'][entry['stage']]}"
+
+  p.harness-milestone
+    = entry['card']['text']
+
+  - if entry['editor']
+    p.harness-note
+      = "#{strings['editor']}: "
+
+      span class="harness-tag element-#{entry['editor']['group']}"
+        = entry['editor']['text']
+
+- when 'play'
+  p.harness-entry
+    span.harness-player
+      = player_name(entry['player'])
+
+    span class="harness-tag element-#{entry['card']['group']} #{'editor' if entry['editor']}"
+      = entry['card']['text']
+
+    = entry['text']
+
+- when 'discard'
+  p.harness-note
+    = "#{player_name(entry['player'])} #{strings['discard']} "
+
+    span class="harness-tag element-#{entry['card']['group']}"
+      = entry['card']['text']
+
+- when 'draw'
+  p.harness-note
+    = "#{player_name(entry['player'])} #{strings['draw']}"
+
+- when 'proposal'
+  p.harness-entry.harness-proposal
+    span.harness-player
+      = player_name(entry['player'])
+
+    strong
+      = entry['title']
+
+    = entry['text']
+
+- when 'vote'
+  p.harness-note
+    = [player_name(entry['player']), strings[entry['vote'] ? 'vote_yes' : 'vote_no'], entry['text']].compact.join(' · ')
+
+- when 'rejected'
+  p.harness-note
+    = strings['rejected']
+
+- when 'closed'
+  p.harness-closed
+    = "#{strings['chapter']} #{entry['chapter']}: #{entry['title']}"
+
+- when 'season_completed'
+  p.harness-closed
+    = format(strings['season_completed'], season: entry['season'])
+
+- when 'milestone'
+  p.harness-note
+    = "#{player_name(entry['player'])} #{strings['chooses']}"
+
+  - if entry['text']
+    p.harness-entry
+      span.harness-player
+        = player_name(entry['player'])
+
+      = entry['text']
+
+- when 'renew'
+  p.harness-note
+    = [player_name(entry['player']), strings[entry['renew'] ? 'renew_yes' : 'renew_no'], entry['text']].compact.join(' · ')
+
+- when 'cancelled'
+  p.harness-closed.harness-warning
+    = strings['cancelled']
+
+- when 'invalid'
+  p.harness-note.harness-warning
+    = "#{player_name(entry['player'])}: #{strings['invalid']} (#{entry['error']})"
+
+- when 'over'
+  p.harness-closed
+    = "#{strings['results'][entry['result']]} · #{strings['seasons']}: #{entry['seasons']}"

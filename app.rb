@@ -4,6 +4,7 @@ require 'sinatra'
 require 'asciidoctor'
 
 require_relative 'decks'
+require_relative 'harness/harness'
 
 helpers do
     def language
@@ -31,6 +32,27 @@ helpers do
 
         query.empty? ? path : "#{path}?#{URI.encode_www_form(query)}"
     end
+
+    def game()
+        @game ||= (Game.load(params[:id]) rescue nil) || halt(404)
+    end
+
+    def harness_card(card)
+        @harness_decks ||= Decks.all(game.state['language']).to_h { |deck| [deck['id'], deck] }
+
+        milestone = card['kind'] == 'milestone'
+
+        card.merge(
+            'deck' => @harness_decks[card['deck']],
+            'label' => milestone ? locale['stages'][card['group']] : locale['types'][card['group']],
+            'step' => milestone ? Game::STAGES.index(card['group']) + 1 : nil,
+            'steps' => Game::STAGES.size
+        )
+    end
+
+    def player_name(index)
+        game.players[index]['name']
+    end
 end
 
 get '/' do
@@ -53,4 +75,56 @@ end
 
 get '/guide' do
     document('guide', Decks.guide(language))
+end
+
+get '/harness' do
+    @page = 'harness'
+
+    @decks = Decks.all(language).reject { |deck| Harness::ADULT.include?(deck['id']) }
+
+    @models = Harness.models
+
+    @games = Game.all
+
+    slim :harness
+end
+
+post '/harness' do
+    decks = Decks.all(language).reject { |deck| Harness::ADULT.include?(deck['id']) }
+
+    bases = decks.select { |deck| deck['kind'] == 'base' }.map { |deck| deck['id'] }
+
+    expansions = decks.select { |deck| deck['kind'] == 'expansion' }.map { |deck| deck['id'] }
+
+    seats = Array(params[:seats]).first(Harness::SEATS)
+
+    redirect link('/harness') if seats.none? { |seat| Harness.model(seat) }
+
+    game = Harness.create(
+        language: language,
+        base: bases.include?(params[:base]) ? params[:base] : bases.first,
+        expansions: Array(params[:expansions]) & expansions,
+        difficulty: Game::DIFFICULTIES.include?(params[:difficulty]) ? params[:difficulty] : 'normal',
+        seats: seats
+    )
+
+    game.save
+
+    redirect link("/harness/#{game.id}")
+end
+
+get '/harness/:id' do
+    @page = 'harness'
+
+    @path = "/harness/#{game.id}"
+
+    slim :harness_game
+end
+
+post '/harness/:id/step' do
+    Harness.run(game, params[:target])
+
+    game.save
+
+    redirect link("/harness/#{game.id}")
 end

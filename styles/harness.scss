@@ -1,0 +1,306 @@
+.harness-new {
+    gap: 24px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+}
+
+.harness-form, .harness-games {
+    padding: 16px 20px;
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    background-color: var(--surface);
+
+    h2 {
+        margin: 0 0 12px;
+
+        font-size: 20px;
+    }
+}
+
+.harness-form {
+    gap: 16px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    .button {
+        font-size: 14px;
+        font-family: inherit;
+    }
+
+    label.button {
+        input {
+            display: none;
+        }
+
+        &:has(input:checked) {
+            border-color: var(--ink);
+
+            color: var(--surface);
+
+            background-color: var(--ink);
+        }
+    }
+}
+
+.harness-field {
+    gap: 6px;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.harness-label {
+    color: var(--muted);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 0.04em;
+
+    text-transform: uppercase;
+}
+
+.harness-options {
+    gap: 4px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+}
+
+.harness-seats {
+    gap: 8px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, auto);
+}
+
+.harness-seat {
+    gap: 6px;
+
+    display: flex;
+
+    align-items: center;
+
+    span {
+        color: var(--muted);
+
+        font-size: 13px;
+    }
+
+    select {
+        padding: 4px 8px;
+
+        font-size: 14px;
+        font-family: inherit;
+
+        border: 1px solid var(--border);
+        border-radius: var(--radius-small);
+    }
+}
+
+.harness-games {
+    min-width: 360px;
+}
+
+.harness-game {
+    gap: 2px 12px;
+
+    display: grid;
+
+    padding: 8px 0;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    border-top: 1px solid var(--border);
+
+    grid-template-columns: 1fr auto;
+
+    &:hover .harness-game-id {
+        text-decoration: underline;
+    }
+
+    .harness-game-id {
+        font-weight: 700;
+    }
+
+    .harness-game-players {
+        color: var(--muted);
+
+        font-size: 13px;
+
+        grid-column: 1;
+    }
+
+    .harness-game-result {
+        font-size: 13px;
+
+        grid-row: 1 / 3;
+        grid-column: 2;
+
+        align-self: center;
+    }
+}
+
+.harness-status {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.harness-step {
+    gap: 4px;
+
+    display: flex;
+
+    .button {
+        font-family: inherit;
+    }
+}
+
+.harness-view {
+    gap: 24px;
+
+    display: grid;
+
+    align-items: start;
+
+    grid-template-columns: minmax(0, 1fr) 70mm;
+}
+
+.harness-story {
+    padding: 16px 32px 32px;
+
+    font-size: 16px;
+    font-family: var(--serif-font);
+
+    line-height: 1.55;
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    background-color: var(--surface);
+
+    h2 {
+        margin: 24px 0 8px;
+
+        padding-bottom: 4px;
+
+        font-size: 18px;
+        font-family: var(--sans-font);
+
+        border-bottom: 2px solid var(--ink);
+    }
+
+    p {
+        margin: 6px 0;
+    }
+}
+
+.harness-player {
+    margin-right: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--sans-font);
+}
+
+.harness-milestone {
+    font-style: italic;
+}
+
+.harness-note {
+    color: var(--muted);
+
+    font-size: 13px;
+    font-family: var(--sans-font);
+}
+
+.harness-proposal strong {
+    margin-right: 8px;
+}
+
+.harness-closed {
+    font-weight: 700;
+    font-family: var(--sans-font);
+}
+
+.harness-warning {
+    color: var(--character);
+}
+
+.harness-tag {
+    --accent: var(--ink);
+
+    display: inline-block;
+
+    margin-right: 8px;
+    padding: 0 8px;
+
+    font-size: 12px;
+    font-family: var(--sans-font);
+
+    line-height: 20px;
+
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-small);
+
+    background-color: var(--hover);
+
+    &.editor {
+        outline: 1px dashed var(--accent);
+    }
+
+    &.element-character { --accent: var(--character); }
+    &.element-place { --accent: var(--place); }
+    &.element-object { --accent: var(--object); }
+    &.element-event { --accent: var(--event); }
+    &.element-power { --accent: var(--power); }
+}
+
+.harness-table {
+    top: 60px;
+
+    position: sticky;
+
+    gap: 16px;
+
+    .harness-section {
+        gap: 6px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        &.current .harness-label {
+            color: var(--ink);
+        }
+    }
+
+    .harness-hand {
+        gap: 4px;
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        .harness-tag {
+            margin: 0;
+        }
+    }
+}

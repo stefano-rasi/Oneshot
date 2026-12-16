@@ -1,0 +1,48 @@
+- state = game.state
+
+.toolbar-view
+  .deck-buttons
+    span.harness-status
+      - if game.over?
+        = "#{locale['harness']['results'][state['result']]} · #{locale['harness']['seasons']}: #{state['seasons_completed']}"
+      - else
+        = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"
+
+  .action-buttons
+    span.count
+      = "#{locale['harness']['deck']}: #{state['deck'].size}"
+
+    - unless game.over?
+      form.harness-step method="post" action=link("/harness/#{game.id}/step")
+        - ['step', 'chapter', 'end'].each do |target|
+          button.button class=('selected' if target == 'step') name="target" value=target
+            = locale['harness']['targets'][target]
+
+.harness-view
+  article.harness-story
+    - state['log'].each do |entry|
+      == slim :harness_entry, locals: {entry: entry}
+
+  aside.harness-table.cards-view.compact
+    section.harness-section
+      .harness-label
+        = locale['harness']['milestone']
+
+      == slim :card, locals: {card: harness_card(state['milestone'])}
+
+    - if state['editor']
+      section.harness-section
+        .harness-label
+          = locale['harness']['editor']
+
+        == slim :card, locals: {card: harness_card(state['editor'])}
+
+    - game.players.each_with_index do |player, index|
+      section.harness-section class=('current' if index == state['turn'] && !game.over?)
+        .harness-label
+          = player['name']
+
+        .harness-hand
+          - player['hand'].each do |card|
+            span class="harness-tag element-#{card['group']}"
+              = card['text']

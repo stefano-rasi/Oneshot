@@ -18,8 +18,50 @@ kinds:
 pages:
   cards: Cards
   guide: Guide
+  harness: Harness
 milestone: Milestone
 milestones: Milestones
 elements: Elements
 all: All
 compact: Compact
+harness:
+  new: New game
+  base: Base set
+  expansions: Expansions
+  difficulty: Difficulty
+  difficulties:
+    easy: Easy
+    normal: Normal
+    hard: Hard
+  players: Players
+  seat: Seat
+  empty: Empty
+  start: Start
+  games: Games
+  no_games: No games
+  targets:
+    step: Next
+    chapter: To end of chapter
+    end: To the end
+  season: Season
+  chapter: Chapter
+  deck: Deck
+  cover: Cover
+  milestone: Milestone
+  editor: Editor's request
+  setup: "Element deck: %{deck} cards (%{removed} removed for difficulty)"
+  discard: discards
+  draw: draws a card
+  vote_yes: votes yes
+  vote_no: votes no
+  rejected: Proposal rejected, play goes on
+  season_completed: "Season %{season} completed"
+  chooses: chooses the next Milestone
+  renew_yes: wants to renew the series
+  renew_no: wants to end the series
+  cancelled: The Element deck ran out, the editor cancels the series
+  invalid: invalid action, plays at random
+  results:
+    closed: Series ended
+    cancelled: Series cancelled
+  seasons: Seasons completed
