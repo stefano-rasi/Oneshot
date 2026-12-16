@@ -115,12 +115,28 @@ class Game
 
         path = File.join(FOLDER, "#{id}.json")
 
-        File.exist?(path) ? new(JSON.parse(File.read(path, encoding: 'UTF-8'))) : nil
+        File.exist?(path) ? new(JSON.parse(read(path))) : nil
     end
 
     def self.all()
         Dir.glob(File.join(FOLDER, '*.json')).sort_by { |path| File.mtime(path) }.reverse.map do |path|
-            new(JSON.parse(File.read(path, encoding: 'UTF-8')))
+            new(JSON.parse(read(path)))
+        end
+    end
+
+    def self.read(path)
+        attempts = 0
+
+        begin
+            File.read(path, encoding: 'UTF-8')
+        rescue Errno::EACCES
+            attempts += 1
+
+            raise if attempts > 20
+
+            sleep 0.05
+
+            retry
         end
     end
 
@@ -131,7 +147,23 @@ class Game
     def save()
         Dir.mkdir(FOLDER) unless Dir.exist?(FOLDER)
 
-        File.write(File.join(FOLDER, "#{id}.json"), JSON.pretty_generate(@state), encoding: 'UTF-8')
+        path = File.join(FOLDER, "#{id}.json")
+
+        File.write("#{path}.tmp", JSON.pretty_generate(@state), encoding: 'UTF-8')
+
+        attempts = 0
+
+        begin
+            File.rename("#{path}.tmp", path)
+        rescue Errno::EACCES
+            attempts += 1
+
+            raise if attempts > 20
+
+            sleep 0.05
+
+            retry
+        end
     end
 
     def append(exchange)

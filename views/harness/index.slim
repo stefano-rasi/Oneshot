@@ -52,7 +52,7 @@ form.toolbar-view.harness-toolbar method="post" action=link('/harness')
 
             select name="seats[]"
               - @models.each do |model|
-                option value=model['id']
+                option value=model['id'] class=('harness-random' if model['type'] == 'random')
                   = model['name']
 
   button.button.selected.harness-start type="submit"
@@ -105,7 +105,11 @@ table.harness-games
           = locale['harness']['difficulties'][state['difficulty']]
 
         td
-          - if game.over?
+          - if Harness.running?(game.id)
+            span.harness-running
+              = locale['harness']['running']
+
+          - elsif game.over?
             = "#{locale['harness']['results'][state['result']]} · #{locale['harness']['seasons']}: #{state['seasons_completed']}"
           - else
             = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"

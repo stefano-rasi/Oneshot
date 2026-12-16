@@ -25,6 +25,9 @@ elements: Elementi
 all: Tutti
 compact: Compatta
 harness:
+  running: In corso…
+  stop: Ferma
+  path: Percorso
   usage: "%{calls} chiamate · %{tokens} token"
   expansions: Espansioni
   difficulty: Difficoltà

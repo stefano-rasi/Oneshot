@@ -1,18 +1,18 @@
-- id: random
-  type: random
-  name: Random
+- id: deepseek
+  type: ai
+  name: DeepSeek V4.1
+  model: deepseek/deepseek-v4.1-flash-1017
 
 - id: qwen
-  name: Qwen 4
   type: ai
+  name: Qwen 4
   model: qwen/qwen4-35b-a3b
 
 - id: haiku
-  name: Haiku 5.5
   type: ai
+  name: Haiku 5.5
   model: anthropic/claude-haiku-5.5
 
-- id: deepseek
-  name: DeepSeek V4.1
-  type: ai
-  model: deepseek/deepseek-v4.1-flash-1017
+- id: random
+  type: random
+  name: Random

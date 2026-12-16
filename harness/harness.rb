@@ -13,6 +13,10 @@ module Harness
 
     LIMIT = 1000
 
+    RUNNING = {}
+
+    LOCK = Mutex.new
+
     def models()
         YAML.safe_load(File.read(File.join(__dir__, 'models.yml'), encoding: 'UTF-8'))
     end
@@ -77,11 +81,45 @@ module Harness
         costs.empty? ? nil : costs.sum
     end
 
+    def running?(id)
+        LOCK.synchronize { RUNNING.key?(id) }
+    end
+
+    def start(id, target)
+        LOCK.synchronize do
+            return if RUNNING.key?(id)
+
+            RUNNING[id] = false
+        end
+
+        Thread.new do
+            game = Game.load(id)
+
+            run(game, target) do
+                flag = LOCK.synchronize { RUNNING[id] }
+
+                flag == :delete ? game.delete : game.save
+
+                flag
+            end
+        rescue StandardError => error
+            warn "#{id}: #{error.class}: #{error.message}"
+        ensure
+            LOCK.synchronize { RUNNING.delete(id) }
+        end
+    end
+
+    def stop(id, flag = true)
+        LOCK.synchronize { RUNNING[id] = flag if RUNNING.key?(id) }
+    end
+
     def run(game, target)
         chapter = [game.state['season'], game.state['chapter']]
 
         LIMIT.times do
             break unless step(game)
+
+            break if block_given? && yield
 
             break if target == 'step'
 

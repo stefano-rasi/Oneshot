@@ -1,0 +1,130 @@
+- state = game.state
+
+- running = Harness.running?(game.id)
+
+.toolbar-view data-running=(running ? 'true' : nil)
+  .deck-buttons.harness-crumbs
+    a.harness-back href=link('/harness')
+      = "‹ #{locale['pages']['harness']}"
+
+    span.harness-id
+      = game.id
+
+    span.harness-status
+      - if game.over?
+        = "#{locale['harness']['results'][state['result']]} · #{locale['harness']['seasons']}: #{state['seasons_completed']}"
+      - else
+        = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"
+
+  .action-buttons
+    - if Harness.cost(game)
+      span.count
+        = format('$%.4f', Harness.cost(game))
+
+    span.count
+      = "#{locale['harness']['deck']}: #{state['deck'].size}"
+
+    - if running
+      span.harness-running
+        = locale['harness']['running']
+
+      form.harness-step method="post" action=link("/harness/#{game.id}/stop")
+        button.button.selected
+          = locale['harness']['stop']
+
+    - elsif !game.over?
+      form.harness-step method="post" action=link("/harness/#{game.id}/step")
+        - ['step', 'chapter', 'end'].each do |target|
+          button.button class=('selected' if target == 'step') name="target" value=target
+            = locale['harness']['targets'][target]
+
+.harness-view
+  article.harness-story
+    - state['log'].each do |entry|
+      == slim :'harness/entry', locals: {entry: entry}
+
+  aside.harness-table.cards-view.compact
+    section.harness-section
+      .harness-label
+        = locale['harness']['milestone']
+
+      == slim :card, locals: {card: harness_card(state['milestone'])}
+
+    - path = harness_path(game)
+
+    - if path.size > 1
+      section.harness-section
+        .harness-label
+          = locale['harness']['path']
+
+        ol.harness-path
+          - path.each do |step|
+            li class=('open' unless step['title'])
+              .harness-path-stage
+                = "#{step['season']}.#{step['chapter']} · #{locale['stages'][step['stage']]}"
+
+              .harness-path-text
+                = step['text']
+
+              - if step['title']
+                .harness-path-title
+                  = "✓ #{step['title']}"
+
+    - if state['editor']
+      section.harness-section
+        .harness-label
+          = locale['harness']['editor']
+
+        == slim :card, locals: {card: harness_card(state['editor'])}
+
+    - game.players.each_with_index do |player, index|
+      section.harness-section class=('current' if index == state['turn'] && !game.over?)
+        .harness-label
+          = player['name']
+
+        - if player['usage']
+          .harness-usage
+            = [format(locale['harness']['usage'], calls: player['usage']['calls'], tokens: player['usage']['prompt'] + player['usage']['completion']), (format('$%.4f', player['usage']['cost']) if player['usage']['cost'])].compact.join(' · ')
+
+        .harness-hand
+          - player['hand'].each do |card|
+            == slim :'harness/tag', locals: {card: card, editor: false}
+
+- if running
+  javascript:
+    (function () {
+        function bottom() {
+            return window.innerHeight + window.scrollY >= document.body.scrollHeight - 80;
+        }
+
+        window.scrollTo(0, document.body.scrollHeight);
+
+        function refresh() {
+            fetch(window.location.href, {cache: 'no-store'}).then(function (response) {
+                return response.text();
+            }).then(function (html) {
+                var page = new DOMParser().parseFromString(html, 'text/html');
+                var follow = bottom();
+                var aside = document.querySelector('.harness-table');
+                var scroll = aside ? aside.scrollTop : 0;
+
+                ['.toolbar-view', '.harness-view'].forEach(function (selector) {
+                    document.querySelector(selector).innerHTML = page.querySelector(selector).innerHTML;
+                });
+
+                document.querySelector('.harness-table').scrollTop = scroll;
+
+                if (follow) {
+                    window.scrollTo(0, document.body.scrollHeight);
+                }
+
+                if (page.querySelector('[data-running]')) {
+                    setTimeout(refresh, 1500);
+                }
+            }).catch(function () {
+                setTimeout(refresh, 3000);
+            });
+        }
+
+        setTimeout(refresh, 1500);
+    })();

@@ -56,6 +56,17 @@ helpers do
         end.join(', ')
     end
 
+    def harness_path(game)
+        game.state['log'].each_with_object([]) do |entry, path|
+            case entry['kind']
+            when 'chapter'
+                path << {'season' => entry['season'], 'chapter' => entry['chapter'], 'stage' => entry['stage'], 'text' => entry['card']['text'], 'title' => nil}
+            when 'closed'
+                path.last['title'] = entry['title'] if path.last
+            end
+        end
+    end
+
     def player_name(index)
         game.players[index]['name']
     end
@@ -94,7 +105,7 @@ get '/harness' do
 
     @deck_names = Decks.all(language).to_h { |deck| [deck['id'], [deck['icon'], deck['name']].compact.join(' ')] }
 
-    slim :harness
+    slim :'harness/index'
 end
 
 post '/harness' do
@@ -128,19 +139,33 @@ get '/harness/:id' do
 
     @path = "/harness/#{game.id}"
 
-    slim :harness_game
+    slim :'harness/game'
 end
 
 post '/harness/:id/delete' do
+    Harness.stop(game.id, :delete)
+
     game.delete
 
     redirect link('/harness')
 end
 
 post '/harness/:id/step' do
-    Harness.run(game, params[:target])
+    unless Harness.running?(game.id)
+        if params[:target] == 'step'
+            Harness.run(game, 'step')
 
-    game.save
+            game.save
+        else
+            Harness.start(game.id, params[:target])
+        end
+    end
+
+    redirect link("/harness/#{game.id}")
+end
+
+post '/harness/:id/stop' do
+    Harness.stop(game.id)
 
     redirect link("/harness/#{game.id}")
 end

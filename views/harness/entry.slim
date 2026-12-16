@@ -19,23 +19,25 @@
   h2
     = "#{strings['season']} #{entry['season']} · #{strings['chapter']} #{entry['chapter']} · #{locale['stages'][entry['stage']]}"
 
-  p.harness-milestone
-    = entry['card']['text']
+  .harness-milestone
+    .harness-label
+      = locale['milestone']
+
+    p
+      = entry['card']['text']
 
   - if entry['editor']
     p.harness-note
       = "#{strings['editor']}: "
 
-      span class="harness-tag element-#{entry['editor']['group']}"
-        = entry['editor']['text']
+      == slim :'harness/tag', locals: {card: entry['editor'], editor: false}
 
 - when 'play'
   p.harness-entry
     span.harness-player
       = player_name(entry['player'])
 
-    span class="harness-tag element-#{entry['card']['group']} #{'editor' if entry['editor']}"
-      = entry['card']['text']
+    == slim :'harness/tag', locals: {card: entry['card'], editor: entry['editor']}
 
     = entry['text']
 
@@ -43,8 +45,7 @@
   p.harness-note
     = "#{player_name(entry['player'])} #{strings['discard']} "
 
-    span class="harness-tag element-#{entry['card']['group']}"
-      = entry['card']['text']
+    == slim :'harness/tag', locals: {card: entry['card'], editor: false}
 
 - when 'draw'
   p.harness-note
@@ -78,7 +79,10 @@
 
 - when 'milestone'
   p.harness-note
-    = "#{player_name(entry['player'])} #{strings['chooses']}"
+    = "#{player_name(entry['player'])} #{strings['chooses']}: "
+
+    em
+      = entry['card']['text']
 
   - if entry['text']
     p.harness-entry

@@ -25,6 +25,9 @@ elements: Elements
 all: All
 compact: Compact
 harness:
+  running: Running…
+  stop: Stop
+  path: Path
   usage: "%{calls} calls · %{tokens} tokens"
   expansions: Expansions
   difficulty: Difficulty

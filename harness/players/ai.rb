@@ -262,7 +262,7 @@ class AiPlayer
             allowed << '"play_editor": play the editor\'s request and narrate it in "text"' if options['editor']
             allowed << '"discard": discard the card with index "card" and draw (no story)' if options['discard']
             allowed << '"draw": your hand is empty, draw a card' if options['draw']
-            allowed << '"close": propose to close the chapter, with a "title" and the closing scene in "text"' if options['close']
+            allowed << '"close": propose to close the chapter, with a short "title" for the chapter (without the word chapter or its number) and the closing scene in "text"' if options['close']
 
             "It is your turn. Choose an action:\n- #{allowed.join("\n- ")}\nAnswer with {\"action\", \"card\", \"title\", \"text\"}; use 0 and \"\" for the fields you do not need."
         when 'vote'

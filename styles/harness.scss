@@ -87,6 +87,10 @@
     }
 }
 
+.harness-random {
+    color: var(--muted);
+}
+
 .harness-seat {
     gap: 4px;
 
@@ -207,6 +211,21 @@
     font-weight: 700;
 }
 
+.harness-running {
+    color: var(--ink);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    animation: harness-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes harness-pulse {
+    50% {
+        opacity: 0.35;
+    }
+}
+
 .harness-status {
     color: var(--muted);
 
@@ -272,7 +291,58 @@
 }
 
 .harness-milestone {
+    margin: 8px 0 16px;
+    padding: 10px 14px;
+
+    border-left: 3px solid var(--ink);
+    border-radius: 4px;
+
+    background-color: var(--desk);
+
+    p {
+        margin: 2px 0 0;
+
+        font-style: italic;
+    }
+}
+
+.harness-path {
+    margin: 0;
+    padding: 0;
+
+    gap: 8px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    list-style: none;
+
+    font-size: 12px;
+
+    li {
+        padding-left: 10px;
+
+        border-left: 2px solid var(--border);
+
+        &.open {
+            border-left-color: var(--ink);
+        }
+    }
+}
+
+.harness-path-stage {
+    color: var(--muted);
+
+    font-size: 11px;
+}
+
+.harness-path-text {
     font-style: italic;
+}
+
+.harness-path-title {
+    color: var(--muted);
 }
 
 .harness-note {
@@ -317,6 +387,19 @@
         outline: 1px dashed var(--accent);
     }
 
+    .harness-type {
+        margin-right: 6px;
+
+        color: var(--accent);
+
+        font-size: 10px;
+        font-weight: 700;
+
+        letter-spacing: 0.05em;
+
+        text-transform: uppercase;
+    }
+
     &.element-character { --accent: var(--character); }
     &.element-place { --accent: var(--place); }
     &.element-object { --accent: var(--object); }
@@ -327,7 +410,11 @@
 .harness-table {
     top: 60px;
 
+    max-height: calc(100vh - 72px);
+
     position: sticky;
+
+    overflow-y: auto;
 
     gap: 16px;
 
