@@ -112,12 +112,7 @@ class AiPlayer
     def usage(response)
         usage = response['usage'] || {}
 
-        prompt = usage['prompt_tokens'].to_i
-        completion = usage['completion_tokens'].to_i
-
-        cost = usage['cost'] || (prompt * @model['price'][0] + completion * @model['price'][1]) / 1_000_000.0
-
-        {'prompt' => prompt, 'completion' => completion, 'cost' => cost.to_f}
+        {'prompt' => usage['prompt_tokens'].to_i, 'completion' => usage['completion_tokens'].to_i, 'cost' => usage['cost']&.to_f}
     end
 
     def parse(content)

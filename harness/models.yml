@@ -1,21 +1,18 @@
 - id: random
-  name: Random
   type: random
-
-- id: haiku
-  name: Haiku 5.5
-  type: openrouter
-  model: anthropic/claude-haiku-5.5
-  price: [0.10, 0.50]
+  name: Random
 
 - id: qwen
   name: Qwen 4
-  type: openrouter
+  type: ai
   model: qwen/qwen4-35b-a3b
-  price: [0.024, 0.144]
+
+- id: haiku
+  name: Haiku 5.5
+  type: ai
+  model: anthropic/claude-haiku-5.5
 
 - id: deepseek
   name: DeepSeek V4.1
-  type: openrouter
+  type: ai
   model: deepseek/deepseek-v4.1-flash-1017
-  price: [0.045, 0.25]

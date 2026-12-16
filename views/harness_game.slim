@@ -15,7 +15,7 @@
         = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"
 
   .action-buttons
-    - if game.players.any? { |player| player['usage'] }
+    - if Harness.cost(game)
       span.count
         = format('$%.4f', Harness.cost(game))
 
@@ -54,7 +54,7 @@
 
         - if player['usage']
           .harness-usage
-            = format(locale['harness']['usage'], calls: player['usage']['calls'], tokens: player['usage']['prompt'] + player['usage']['completion'], cost: format('$%.4f', player['usage']['cost']))
+            = [format(locale['harness']['usage'], calls: player['usage']['calls'], tokens: player['usage']['prompt'] + player['usage']['completion']), (format('$%.4f', player['usage']['cost']) if player['usage']['cost'])].compact.join(' · ')
 
         .harness-hand
           - player['hand'].each do |card|

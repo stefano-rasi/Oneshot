@@ -24,7 +24,7 @@ module Harness
     def player(model)
         case model['type']
         when 'random' then RandomPlayer.new
-        when 'openrouter' then AiPlayer.new(model)
+        when 'ai' then AiPlayer.new(model)
         end
     end
 
@@ -61,18 +61,20 @@ module Harness
     end
 
     def record(game, exchange)
-        usage = game.players[exchange['player']]['usage'] ||= {'calls' => 0, 'prompt' => 0, 'completion' => 0, 'cost' => 0.0}
+        usage = game.players[exchange['player']]['usage'] ||= {'calls' => 0, 'prompt' => 0, 'completion' => 0, 'cost' => nil}
 
         usage['calls'] += 1
         usage['prompt'] += exchange['usage']['prompt']
         usage['completion'] += exchange['usage']['completion']
-        usage['cost'] += exchange['usage']['cost']
+        usage['cost'] = usage['cost'].to_f + exchange['usage']['cost'] if exchange['usage']['cost']
 
         game.append(exchange)
     end
 
     def cost(game)
-        game.players.sum { |player| player.dig('usage', 'cost') || 0 }
+        costs = game.players.filter_map { |player| player.dig('usage', 'cost') }
+
+        costs.empty? ? nil : costs.sum
     end
 
     def run(game, target)

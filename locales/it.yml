@@ -25,7 +25,7 @@ elements: Elementi
 all: Tutti
 compact: Compatta
 harness:
-  usage: "%{calls} chiamate · %{tokens} token · %{cost}"
+  usage: "%{calls} chiamate · %{tokens} token"
   expansions: Espansioni
   difficulty: Difficoltà
   difficulties:
