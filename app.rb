@@ -50,6 +50,12 @@ helpers do
         )
     end
 
+    def models_summary(game)
+        game.players.map { |player| Harness.model(player['model'])&.fetch('name') || player['model'] }.tally.map do |name, count|
+            count > 1 ? "#{name} ×#{count}" : name
+        end.join(', ')
+    end
+
     def player_name(index)
         game.players[index]['name']
     end
@@ -86,6 +92,8 @@ get '/harness' do
 
     @games = Game.all
 
+    @deck_names = Decks.all(language).to_h { |deck| [deck['id'], [deck['icon'], deck['name']].compact.join(' ')] }
+
     slim :harness
 end
 
@@ -96,9 +104,11 @@ post '/harness' do
 
     expansions = decks.select { |deck| deck['kind'] == 'expansion' }.map { |deck| deck['id'] }
 
-    seats = Array(params[:seats]).first(Harness::SEATS)
+    count = params[:count].to_i.clamp(1, Harness::SEATS)
 
-    redirect link('/harness') if seats.none? { |seat| Harness.model(seat) }
+    seats = Array(params[:seats]).first(count)
+
+    redirect link('/harness') unless seats.size == count && seats.all? { |seat| Harness.model(seat) }
 
     game = Harness.create(
         language: language,
@@ -119,6 +129,12 @@ get '/harness/:id' do
     @path = "/harness/#{game.id}"
 
     slim :harness_game
+end
+
+post '/harness/:id/delete' do
+    game.delete
+
+    redirect link('/harness')
 end
 
 post '/harness/:id/step' do

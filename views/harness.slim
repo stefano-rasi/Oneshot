@@ -1,12 +1,9 @@
-.harness-new
-  form.harness-form method="post" action=link('/harness')
-    h2
-      = locale['harness']['new']
+form.toolbar-view.harness-toolbar method="post" action=link('/harness')
+  .harness-group
+    span.harness-label
+      = locale['harness']['sets']
 
-    .harness-field
-      .harness-label
-        = locale['harness']['base']
-
+    .harness-row
       .harness-options
         - @decks.select { |deck| deck['kind'] == 'base' }.each_with_index do |deck, index|
           label.button
@@ -14,67 +11,106 @@
 
             = [deck['icon'], deck['name']].compact.join(' ')
 
-    .harness-field
-      .harness-label
-        = locale['harness']['expansions']
-
       .harness-options
+        span.harness-sublabel
+          = locale['harness']['expansions']
+
         - @decks.select { |deck| deck['kind'] == 'expansion' }.each do |deck|
           label.button
             input type="checkbox" name="expansions[]" value=deck['id']
 
             = [deck['icon'], deck['name']].compact.join(' ')
 
-    .harness-field
-      .harness-label
-        = locale['harness']['difficulty']
+  .harness-group
+    span.harness-label
+      = locale['harness']['difficulty']
+
+    .harness-options
+      - Game::DIFFICULTIES.each do |difficulty|
+        label.button
+          input type="radio" name="difficulty" value=difficulty checked=(difficulty == 'normal')
+
+          = locale['harness']['difficulties'][difficulty]
+
+  .harness-group
+    span.harness-label
+      = locale['harness']['players']
+
+    .harness-row
+      .harness-options
+        - (1..Harness::SEATS).each do |count|
+          label.button
+            input type="radio" name="count" value=count checked=(count == 3)
+
+            = count
 
       .harness-options
-        - Game::DIFFICULTIES.each do |difficulty|
-          label.button
-            input type="radio" name="difficulty" value=difficulty checked=(difficulty == 'normal')
-
-            = locale['harness']['difficulties'][difficulty]
-
-    .harness-field
-      .harness-label
-        = locale['harness']['players']
-
-      .harness-seats
         - Harness::SEATS.times do |seat|
           label.harness-seat
             span
               = seat + 1
 
             select name="seats[]"
-              option value=""
-                = locale['harness']['empty']
-
               - @models.each do |model|
-                option value=model['id'] selected=(seat < 3)
+                option value=model['id']
                   = model['name']
 
-    button.button.selected type="submit"
-      = locale['harness']['start']
+  button.button.selected.harness-start type="submit"
+    = locale['harness']['start']
 
-  section.harness-games
-    h2
-      = locale['harness']['games']
+table.harness-games
+  thead
+    tr
+      th
+        = locale['harness']['game']
 
+      th
+        = locale['harness']['players']
+
+      th
+        = locale['harness']['sets']
+
+      th
+        = locale['harness']['difficulty']
+
+      th
+        = locale['harness']['state']
+
+      th
+
+  tbody
     - if @games.empty?
-      p.harness-note
-        = locale['harness']['no_games']
+      tr
+        td.harness-players colspan="6"
+          = locale['harness']['no_games']
 
     - @games.each do |game|
-      a.harness-game href=link("/harness/#{game.id}")
-        span.harness-game-id
-          = game.id
+      - state = game.state
 
-        span.harness-game-players
-          = game.players.map { |player| player['name'] }.join(', ')
+      tr
+        td
+          a href=link("/harness/#{game.id}")
+            = game.id
 
-        span.harness-game-result
+        td
+          = game.players.size
+
+          span.harness-players
+            = " · #{models_summary(game)}"
+
+        td
+          = ([state['base']] + state['expansions']).map { |id| @deck_names[id] }.join(' + ')
+
+        td
+          = locale['harness']['difficulties'][state['difficulty']]
+
+        td
           - if game.over?
-            = "#{locale['harness']['results'][game.state['result']]} · #{game.state['seasons_completed']}"
+            = "#{locale['harness']['results'][state['result']]} · #{locale['harness']['seasons']}: #{state['seasons_completed']}"
           - else
-            = "#{locale['harness']['season']} #{game.state['season']} · #{locale['harness']['chapter']} #{game.state['chapter']}"
+            = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"
+
+        td.harness-delete
+          form method="post" action=link("/harness/#{game.id}/delete") onsubmit="return confirm(#{format(locale['harness']['confirm_delete'], id: game.id).to_json})"
+            button.button.harness-trash type="submit" title=locale['harness']['delete'] aria-label=locale['harness']['delete']
+              | 🗑️

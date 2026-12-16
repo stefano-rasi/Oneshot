@@ -1,5 +1,5 @@
 require 'json'
-require 'securerandom'
+require 'time'
 
 require_relative '../decks'
 
@@ -55,7 +55,7 @@ class Game
         end
 
         game = new(
-            'id' => "#{Time.now.strftime('%Y%m%d-%H%M%S')}-#{SecureRandom.hex(3)}",
+            'id' => new_id(),
             'language' => language,
             'base' => base,
             'expansions' => expansions,
@@ -84,6 +84,22 @@ class Game
         game
     end
 
+    def self.new_id()
+        base = Time.now.strftime('%Y-%m%d-%H%M')
+
+        id = base
+
+        number = 1
+
+        while File.exist?(File.join(FOLDER, "#{id}.json"))
+            number += 1
+
+            id = "#{base}-#{number}"
+        end
+
+        id
+    end
+
     def self.elements(deck)
         deck['elements'].flat_map do |type, texts|
             texts.map { |text| card(deck['id'], 'element', type, text) }
@@ -103,7 +119,7 @@ class Game
     end
 
     def self.all()
-        Dir.glob(File.join(FOLDER, '*.json')).sort.reverse.map do |path|
+        Dir.glob(File.join(FOLDER, '*.json')).sort_by { |path| File.mtime(path) }.reverse.map do |path|
             new(JSON.parse(File.read(path, encoding: 'UTF-8')))
         end
     end
@@ -116,6 +132,22 @@ class Game
         Dir.mkdir(FOLDER) unless Dir.exist?(FOLDER)
 
         File.write(File.join(FOLDER, "#{id}.json"), JSON.pretty_generate(@state), encoding: 'UTF-8')
+    end
+
+    def append(exchange)
+        Dir.mkdir(FOLDER) unless Dir.exist?(FOLDER)
+
+        File.write(calls_path(), JSON.generate(exchange.merge('time' => Time.now.iso8601)) + "\n", mode: 'a', encoding: 'UTF-8')
+    end
+
+    def calls_path()
+        File.join(FOLDER, "#{id}.calls.jsonl")
+    end
+
+    def delete()
+        [File.join(FOLDER, "#{id}.json"), calls_path()].each do |path|
+            File.delete(path) if File.exist?(path)
+        end
     end
 
     def id()

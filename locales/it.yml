@@ -18,15 +18,14 @@ kinds:
 pages:
   cards: Carte
   guide: Guida
-  harness: Harness
+  harness: Simulatore
 milestone: Milestone
 milestones: Milestone
 elements: Elementi
 all: Tutti
 compact: Compatta
 harness:
-  new: Nuova partita
-  base: Set base
+  usage: "%{calls} chiamate · %{tokens} token · %{cost}"
   expansions: Espansioni
   difficulty: Difficoltà
   difficulties:
@@ -34,10 +33,14 @@ harness:
     normal: Normale
     hard: Difficile
   players: Giocatori
-  seat: Posto
-  empty: Vuoto
+  player_count_one: "%{count} giocatore"
+  player_count_many: "%{count} giocatori"
   start: Inizia
-  games: Partite
+  game: Partita
+  sets: Set
+  state: Stato
+  delete: Cancella
+  confirm_delete: "Cancellare la partita %{id}?"
   no_games: Nessuna partita
   targets:
     step: Avanti

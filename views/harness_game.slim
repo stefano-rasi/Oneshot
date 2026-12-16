@@ -1,7 +1,13 @@
 - state = game.state
 
 .toolbar-view
-  .deck-buttons
+  .deck-buttons.harness-crumbs
+    a.harness-back href=link('/harness')
+      = "‹ #{locale['pages']['harness']}"
+
+    span.harness-id
+      = game.id
+
     span.harness-status
       - if game.over?
         = "#{locale['harness']['results'][state['result']]} · #{locale['harness']['seasons']}: #{state['seasons_completed']}"
@@ -9,6 +15,10 @@
         = "#{locale['harness']['season']} #{state['season']} · #{locale['harness']['chapter']} #{state['chapter']} · #{locale['stages'][Game::STAGES[state['stage']]]}"
 
   .action-buttons
+    - if game.players.any? { |player| player['usage'] }
+      span.count
+        = format('$%.4f', Harness.cost(game))
+
     span.count
       = "#{locale['harness']['deck']}: #{state['deck'].size}"
 
@@ -41,6 +51,10 @@
       section.harness-section class=('current' if index == state['turn'] && !game.over?)
         .harness-label
           = player['name']
+
+        - if player['usage']
+          .harness-usage
+            = format(locale['harness']['usage'], calls: player['usage']['calls'], tokens: player['usage']['prompt'] + player['usage']['completion'], cost: format('$%.4f', player['usage']['cost']))
 
         .harness-hand
           - player['hand'].each do |card|
