@@ -116,6 +116,8 @@ module Harness
     def run(game, target)
         chapter = [game.state['season'], game.state['chapter']]
 
+        cover = game.state['phase'] == 'cover'
+
         LIMIT.times do
             break unless step(game)
 
@@ -124,6 +126,8 @@ module Harness
             break if target == 'step'
 
             break if game.over?
+
+            break if target == 'chapter' && cover && game.state['phase'] != 'cover'
 
             break if target == 'chapter' && game.state['phase'] == 'turn' && [game.state['season'], game.state['chapter']] != chapter
         end

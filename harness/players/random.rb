@@ -2,7 +2,7 @@ class RandomPlayer
     def decide(game, request)
         case request['kind']
         when 'cover'
-            {'text' => '…'}
+            {'text' => '…', 'inspiration' => inspiration(game, request)}
         when 'turn'
             turn(game, request)
         when 'vote'
@@ -14,6 +14,12 @@ class RandomPlayer
         when 'ending'
             {'text' => '…'}
         end
+    end
+
+    def inspiration(game, request)
+        cards = request['inspiration'] || game.players[request['player']]['hand']
+
+        cards.each_index.to_a.sample(rand(0..2))
     end
 
     def turn(game, request)

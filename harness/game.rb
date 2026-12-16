@@ -207,7 +207,9 @@ class Game
 
         @state['milestone'] = @state['milestones']['beginning'].shift
 
-        log('setup', 'removed' => removed, 'deck' => @state['deck'].size)
+        @state['name'] = suggested_name()
+
+        log('setup', 'removed' => removed, 'deck' => @state['deck'].size, 'name' => @state['name'])
 
         if solo?
             inspiration = @state['deck'].shift(INSPIRATION)
@@ -220,6 +222,14 @@ class Game
         end
     end
 
+    def suggested_name()
+        names = Decks.names['japanese']
+
+        gender = ['male', 'female'].sample
+
+        {'gender' => gender, 'text' => "#{names[gender].sample} #{names['surname'].sample}"}
+    end
+
     def difficulty()
         @state['difficulty']
     end
@@ -229,7 +239,7 @@ class Game
 
         case @state['phase']
         when 'cover'
-            {'kind' => 'cover', 'player' => pending['queue'].first, 'inspiration' => pending['inspiration']}
+            {'kind' => 'cover', 'player' => pending['queue'].first, 'inspiration' => pending['inspiration'], 'name' => @state['name']}
         when 'turn'
             {'kind' => 'turn', 'player' => @state['turn'], 'options' => options()}
         when 'vote'
@@ -283,9 +293,19 @@ class Game
 
         story = text(action)
 
-        player = pending['queue'].shift
+        player = pending['queue'].first
 
-        log('cover', 'player' => player, 'text' => story)
+        cards = solo? ? pending['inspiration'] : players[player]['hand']
+
+        indexes = Array(action['inspiration']).select { |index| index.is_a?(Integer) && index >= 0 && index < cards.size }.uniq
+
+        pending['queue'].shift
+
+        entry = {'player' => player, 'text' => story}
+
+        entry['inspiration'] = indexes.map { |index| cards[index] } unless indexes.empty?
+
+        log('cover', entry)
 
         start_chapter() if pending['queue'].empty?
     end

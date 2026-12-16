@@ -49,6 +49,7 @@ harness:
   targets:
     step: Next
     chapter: To end of chapter
+    cover: To end of cover
     end: To the end
   season: Season
   chapter: Chapter
@@ -56,6 +57,11 @@ harness:
   cover: Cover
   milestone: Goal
   editor: Editor's request
+  inspiration: Inspiration
+  name: Suggested name for the protagonist
+  genders:
+    male: male
+    female: female
   setup: "Element deck: %{deck} cards (%{removed} removed for difficulty)"
   discard: discards
   draw: draws a card

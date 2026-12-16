@@ -137,7 +137,9 @@ class AiPlayer
 
     def schema(kind)
         properties = case kind
-        when 'cover', 'ending'
+        when 'cover'
+            {'text' => string, 'inspiration' => {'type' => 'array', 'items' => {'type' => 'integer'}}}
+        when 'ending'
             {'text' => string}
         when 'turn'
             {
@@ -246,13 +248,23 @@ class AiPlayer
     def task(game, request, locale)
         case request['kind']
         when 'cover'
-            inspiration = (request['inspiration'] || []).map { |card| card(card, locale) }
+            if game.solo?
+                text = "Write the cover: who the protagonist is and where the story takes place, in two or three sentences. Include the protagonist's name and what they want, and do not give away the current Goal."
 
-            text = 'Write your part of the cover: introduce the series or your character.'
+                cards = request['inspiration'].each_with_index.map { |card, index| "#{index}: #{card(card, locale)}" }
 
-            text += " Take inspiration from these cards: #{inspiration.join('; ')}." unless inspiration.empty?
+                text += " Take inspiration from these cards: #{cards.join('; ')}. In \"inspiration\" list the indexes of the cards you used."
 
-            "#{text} Answer with {\"text\": ...}."
+                text += " Call the protagonist #{request['name']['text']} (#{request['name']['gender'] == 'male' ? 'a boy or a man' : 'a girl or a woman'})." if request['name']
+            else
+                text = 'Write your part of the cover: add one new detail about the protagonist or the world, in a single sentence. Do not contradict the details already given and do not give away the current Goal. If you need an idea, take inspiration from a card in your hand, without playing it, and put its index in "inspiration"; otherwise leave "inspiration" empty.'
+
+                text += " If the protagonist's name has not been said yet and you give it, use #{request['name']['text']} (#{request['name']['gender'] == 'male' ? 'a boy or a man' : 'a girl or a woman'})." if request['name']
+
+                text += " The cover ends with you: if the protagonist's name or what they want more than anything has not been said yet, your detail must give it." if game.state['pending']['queue'].size == 1
+            end
+
+            "#{text} Answer with {\"text\": ..., \"inspiration\": [...]}."
         when 'turn'
             options = request['options']
 

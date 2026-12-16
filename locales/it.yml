@@ -49,6 +49,7 @@ harness:
   targets:
     step: Avanti
     chapter: Fino a fine capitolo
+    cover: Fino a fine copertina
     end: Fino alla fine
   season: Stagione
   chapter: Capitolo
@@ -56,6 +57,11 @@ harness:
   cover: Copertina
   milestone: Traguardo
   editor: Richiesta dell'editor
+  inspiration: Spunto
+  name: Nome suggerito per il protagonista
+  genders:
+    male: maschile
+    female: femminile
   setup: "Mazzo Elementi: %{deck} carte (%{removed} tolte per la difficoltà)"
   discard: scarta
   draw: pesca una carta

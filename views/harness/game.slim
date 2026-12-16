@@ -36,7 +36,7 @@
       form.harness-step method="post" action=link("/harness/#{game.id}/step")
         - ['step', 'chapter', 'end'].each do |target|
           button.button class=('selected' if target == 'step') name="target" value=target
-            = locale['harness']['targets'][target]
+            = locale['harness']['targets'][target == 'chapter' && state['phase'] == 'cover' ? 'cover' : target]
 
 .harness-view
   article.harness-story

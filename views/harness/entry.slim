@@ -8,12 +8,23 @@
   p.harness-note
     = format(strings['setup'], deck: entry['deck'], removed: entry['removed'])
 
+  - if entry['name']
+    p.harness-note
+      = "#{strings['name']}: #{entry['name']['text']} (#{strings['genders'][entry['name']['gender']]})"
+
 - when 'cover', 'ending'
   p.harness-entry
     span.harness-player
       = player_name(entry['player'])
 
     = entry['text']
+
+  - if entry['inspiration']
+    p.harness-note
+      = "#{strings['inspiration']}: "
+
+      - entry['inspiration'].each do |card|
+        == slim :'harness/tag', locals: {card: card, editor: false}
 
 - when 'chapter'
   h2
