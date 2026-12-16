@@ -19,8 +19,15 @@ pages:
   cards: Carte
   guide: Guida
   diary: Diario
+  names: Nomi
 milestone: Milestone
 milestones: Milestone
 elements: Elementi
 all: Tutti
 compact: Compatta
+names:
+  japanese: Giapponesi
+  fantasy: Fantasy
+  male: Nomi maschili
+  female: Nomi femminili
+  surname: Cognomi

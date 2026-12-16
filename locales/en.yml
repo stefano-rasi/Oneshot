@@ -19,8 +19,15 @@ pages:
   cards: Cards
   guide: Guide
   diary: Diary
+  names: Names
 milestone: Milestone
 milestones: Milestones
 elements: Elements
 all: All
 compact: Compact
+names:
+  japanese: Japanese
+  fantasy: Fantasy
+  male: Male names
+  female: Female names
+  surname: Surnames

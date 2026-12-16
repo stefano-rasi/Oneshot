@@ -1,0 +1,27 @@
+.toolbar-view
+  .deck-buttons
+    - @names.each do |id, set|
+      a.button class=('selected' if id == (@set_id || @names.keys.first)) href=link('/names', set: (id unless id == @names.keys.first))
+        = [set['icon'], locale['names'][id]].compact.join(' ')
+
+.names-view
+  - ['male', 'female', 'surname'].each do |list|
+    section.names-table
+      .names-header
+        = locale['names'][list]
+
+      table
+        tr
+          th
+          - (1..6).each do |column|
+            th
+              = column
+
+        - @set[list].each_slice(6).with_index do |names, row|
+          tr
+            th
+              = "#{row / 6 + 1}#{row % 6 + 1}"
+
+            - names.each do |name|
+              td
+                = name
