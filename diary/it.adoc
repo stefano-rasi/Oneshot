@@ -21,7 +21,7 @@ Per ogni nuova stagione ricopiate questa sezione.
 
 === 1. Inizio
 
-* *Milestone:*
+* *Traguardo:*
 * *Titolo del capitolo:*
 * *Cosa è successo:*
 ** {nbsp}
@@ -30,7 +30,7 @@ Per ogni nuova stagione ricopiate questa sezione.
 
 === 2. Incidente
 
-* *Milestone:*
+* *Traguardo:*
 * *Titolo del capitolo:*
 * *Cosa è successo:*
 ** {nbsp}
@@ -39,7 +39,7 @@ Per ogni nuova stagione ricopiate questa sezione.
 
 === 3. Svolta
 
-* *Milestone:*
+* *Traguardo:*
 * *Titolo del capitolo:*
 * *Cosa è successo:*
 ** {nbsp}
@@ -48,7 +48,7 @@ Per ogni nuova stagione ricopiate questa sezione.
 
 === 4. Climax
 
-* *Milestone:*
+* *Traguardo:*
 * *Titolo del capitolo:*
 * *Cosa è successo:*
 ** {nbsp}
@@ -57,7 +57,7 @@ Per ogni nuova stagione ricopiate questa sezione.
 
 === 5. Epilogo
 
-* *Milestone:*
+* *Traguardo:*
 * *Titolo del capitolo:*
 * *Cosa è successo:*
 ** {nbsp}

@@ -16,7 +16,7 @@ Le regole sono le stesse per entrambi i set, e le espansioni di genere si aggiun
 
 Ogni set base contiene:
 
-* *Mazzo Milestone*: 30 carte, 6 per ognuna delle 5 tappe (Inizio, Incidente, Svolta, Climax, Epilogo).
+* *Mazzo Traguardi*: 30 carte, 6 per ognuna delle 5 tappe (Inizio, Incidente, Svolta, Climax, Epilogo).
 * *Mazzo Elementi*: 50 carte di 5 tipi (Personaggio, Luogo, Oggetto, Evento, Potere), 10 per tipo.
 
 A parte ci sono le *espansioni di genere*: 16 Elementi ciascuna (4 per tipo, per ora senza Poteri). Ogni carta porta l'icona del suo genere.
@@ -48,8 +48,8 @@ L'icona serve a riconoscere e separare le carte dopo averle mescolate.
 ** *set base + 2 espansioni*: 82 Elementi, ad esempio Scuola + Combattimento.
 . Mescolate insieme gli Elementi scelti. Ognuno pesca 5 carte.
 . Togliete carte dal mazzo Elementi in base alla difficoltà: nessuna (facile), 10 (normale), 20 (difficile). Con espansioni aggiungete 5 carte tolte per ogni espansione (normale) o 10 (difficile).
-. Prendete le Milestone del set base scelto, dividetele per tappa in 5 mazzetti coperti e mescolateli.
-. Rivelate una Milestone Inizio: è l'obiettivo del primo capitolo. Comincia chi ha letto un manga più di recente.
+. Prendete i Traguardi del set base scelto, divideteli per tappa in 5 mazzetti coperti e mescolateli.
+. Rivelate un Traguardo dell'Inizio: è l'obiettivo del primo capitolo. Comincia chi ha letto un manga più di recente.
 . Disegnate insieme la copertina (vedi sotto), poi chi comincia gioca la prima carta.
 
 == La copertina
@@ -65,14 +65,14 @@ Prima del primo turno decidete insieme chi è il protagonista e dove si svolge l
 * una persona importante nella sua vita;
 * un segreto.
 
-Fate almeno un giro, poi continuate finché il tavolo non ha voglia di cominciare. Prima di partire devono essere stati detti almeno il nome e cosa desidera il protagonista. Nessuno può smentire un dettaglio già detto, e la copertina deve lasciare spazio alla Milestone Inizio, non anticiparla.
+Fate almeno un giro, poi continuate finché il tavolo non ha voglia di cominciare. Prima di partire devono essere stati detti almeno il nome e cosa desidera il protagonista. Nessuno può smentire un dettaglio già detto, e la copertina deve lasciare spazio al Traguardo dell'Inizio, non anticiparlo.
 
 == Un capitolo
 
 . A turno, in senso orario, giochi una carta Elemento scoperta e racconti 1–3 frasi di storia che la usano.
 . Se non puoi o non vuoi giocare, scarta una carta e pescane una: il turno passa.
-. Quando ognuno ha giocato almeno una carta nel capitolo, al tuo turno puoi raccontare l'arrivo alla Milestone invece di giocare una carta. Se il tavolo la trova convincente, il capitolo si chiude.
-. Chi ha chiuso il capitolo pesca 2 Milestone della tappa successiva, ne sceglie una e la rivela. L'altra torna in fondo al suo mazzetto.
+. Quando ognuno ha giocato almeno una carta nel capitolo, al tuo turno puoi raccontare l'arrivo al Traguardo invece di giocare una carta. Se il tavolo la trova convincente, il capitolo si chiude.
+. Chi ha chiuso il capitolo pesca 2 Traguardi della tappa successiva, ne sceglie uno e lo rivela. L'altro torna in fondo al suo mazzetto.
 . Tutti ripescano fino ad avere 5 carte. Il capitolo successivo comincia dal giocatore a sinistra di chi ha chiuso.
 
 == Fine della partita
@@ -89,10 +89,10 @@ Se il mazzo Elementi finisce a metà stagione, l'editor cancella la serie. Chi h
 == Una nuova stagione
 
 . Decidete quanto tempo è passato dalla stagione precedente. Il protagonista e il mondo sono gli stessi, ma possono essere cambiati.
-. Chi ha chiuso l'Epilogo pesca 2 Milestone Inizio, ne sceglie una e la rivela. L'altra torna in fondo al suo mazzetto.
+. Chi ha chiuso l'Epilogo pesca 2 Traguardi dell'Inizio, ne sceglie uno e lo rivela. L'altro torna in fondo al suo mazzetto.
 . Tutti ripescano fino ad avere 5 carte e si riparte con le regole normali, dal giocatore a sinistra di chi ha chiuso.
 
-Il mazzo Elementi non si rimescola: più stagioni fate, più è facile che finisca prima dell'Epilogo. Ogni mazzetto Milestone ha 6 carte, quindi una serie può durare fino a 6 stagioni.
+Il mazzo Elementi non si rimescola: più stagioni fate, più è facile che finisca prima dell'Epilogo. Ogni mazzetto Traguardi ha 6 carte, quindi una serie può durare fino a 6 stagioni.
 
 == Regole di buon senso
 
@@ -117,15 +117,15 @@ Valgono le regole normali, con queste differenze.
 
 . Scegli il set base e le espansioni e mescola gli Elementi come al solito. Pesca 5 carte.
 . Togli carte dal mazzo Elementi in base alla difficoltà: 10 (facile), 20 (normale), 30 (difficile).
-. Prepara i 5 mazzetti Milestone e rivela una Milestone Inizio.
+. Prepara i 5 mazzetti Traguardi e rivela un Traguardo dell'Inizio.
 . *Copertina*: gira le prime 3 carte del mazzo Elementi come spunto e scrivi chi è il protagonista e dove si svolge la storia. Servono almeno il nome e cosa desidera il protagonista. Poi rimetti le 3 carte in fondo al mazzo.
 
 === Un capitolo
 
-. All'inizio del capitolo gira la prima carta del mazzo Elementi e mettila accanto alla Milestone: è la *richiesta dell'editor*.
+. All'inizio del capitolo gira la prima carta del mazzo Elementi e mettila accanto al Traguardo: è la *richiesta dell'editor*.
 . A ogni turno giochi una carta dalla mano oppure la richiesta dell'editor, e scrivi 1–3 frasi di storia che la usano. Se non puoi o non vuoi giocare, scarta una carta e pescane una.
-. Puoi scrivere l'arrivo alla Milestone quando nel capitolo hai giocato almeno 3 carte, tra cui la richiesta dell'editor. Il capitolo si chiude.
-. Pesca 2 Milestone della tappa successiva, scegline una e rivelala. L'altra torna in fondo al suo mazzetto.
+. Puoi scrivere l'arrivo al Traguardo quando nel capitolo hai giocato almeno 3 carte, tra cui la richiesta dell'editor. Il capitolo si chiude.
+. Pesca 2 Traguardi della tappa successiva, scegline uno e rivelalo. L'altro torna in fondo al suo mazzetto.
 . Ripesca fino ad avere 5 carte.
 
 Al posto del tavolo, giudichi tu se una carta è usata bene. Se ti accorgi che stai barando, aumenta la difficoltà.
@@ -164,11 +164,11 @@ Valgono per entrambe le espansioni:
 Da provare una alla volta; quelle che funzionano diventano standard.
 
 . *Sottotrame segrete*: ognuno ha 1–2 obiettivi narrativi nascosti (es. "il rivale diventa un alleato") che valgono punti se si avverano.
-. *Milestone nascosta*: la Milestone del capitolo si rivela solo dopo che ognuno ha giocato una carta.
+. *Traguardo nascosto*: il Traguardo del capitolo si rivela solo dopo che ognuno ha giocato una carta.
 . *Interruzioni*: carte Flashback e Onomatopea giocabili fuori turno per ribaltare la scena.
 . *Sondaggio dei lettori*: a fine capitolo si vota la "tavola migliore" e il vincitore prende punti popolarità.
 . *Altre espansioni*: 👻 Horror.
 . *Poteri nelle espansioni*: aggiungere 4 carte Potere a ogni espansione di genere.
-. *Milestone di genere*: qualche Milestone specifica per ogni espansione, da aggiungere ai mazzetti del set base.
-. *Niente finali puliti* (Seinen): per chiudere un capitolo, chi racconta l'arrivo alla Milestone deve dire anche cosa si perde per arrivarci (una persona, un'occasione, un'illusione).
+. *Traguardi di genere*: qualche Traguardo specifico per ogni espansione, da aggiungere ai mazzetti del set base.
+. *Niente finali puliti* (Seinen): per chiudere un capitolo, chi racconta l'arrivo al Traguardo deve dire anche cosa si perde per arrivarci (una persona, un'occasione, un'illusione).
 . *Pausa di metà serie*: all'inizio di ogni nuova stagione si rimescola nel mazzo Elementi metà degli scarti, per serie ancora più lunghe.
