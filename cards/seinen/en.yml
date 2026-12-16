@@ -7,6 +7,20 @@ milestones:
   - The protagonist inherits something many people want
   - The protagonist wakes up with a power, and someone is already looking for them
   - A phone call in the middle of the night changes everything
+  - The protagonist gets out of prison after ten years
+  - The protagonist finds a body in their apartment
+  - The protagonist gets an offer they can't refuse
+  - The protagonist finds out their boss has disappeared
+  - The protagonist wins a huge sum they can't spend
+  - The protagonist is mistaken for someone else
+  - The protagonist comes home for their father's funeral
+  - The protagonist is kicked off the police force
+  - The protagonist finds a letter addressed to them, written by a stranger
+  - The protagonist survives an accident in which everyone else died
+  - The protagonist opens a bar with their last savings
+  - The protagonist wakes up with no memory of the last week
+  - The protagonist agrees to keep a package for one night
+  - The protagonist is transferred to a forgotten office
   incident:
   - The protagonist is recruited by an organization they know nothing about
   - Someone offers the protagonist an easy way out
@@ -14,6 +28,20 @@ milestones:
   - An old mistake of the protagonist comes to light
   - Someone the protagonist trusts is living a double life
   - The protagonist puts together a team of unlikely people
+  - The protagonist owes a sum they can't pay
+  - A key witness is killed
+  - The protagonist discovers they are being watched
+  - The protagonist takes their first dirty job
+  - Someone sees the protagonist's power
+  - The protagonist meets an old love married to an enemy
+  - A closed investigation is reopened
+  - The protagonist is framed
+  - A colleague dies in strange circumstances
+  - The protagonist steals from the wrong person
+  - Someone who knows the protagonist's past gets in touch
+  - The protagonist covers up a friend's crime
+  - The protagonist ends up in the middle of a gang war
+  - A secret experiment gets out of hand
   turning_point:
   - The protagonist must team up with the people they were fighting
   - The one who seemed to be the enemy had their reasons
@@ -21,6 +49,20 @@ milestones:
   - The protagonist gets what they wanted, and it isn't enough
   - The protagonist is betrayed by someone they helped
   - The protagonist's power shows its true price
+  - The protagonist discovers they have been working for the enemy
+  - The person to protect was the culprit
+  - The protagonist loses the only evidence
+  - The protagonist kills for the first time
+  - An ally dies because of the protagonist
+  - Everyone believes the protagonist is guilty
+  - The protagonist learns the truth about their own past
+  - The enemy saves the protagonist's life
+  - The protagonist gives up everything and disappears
+  - The protagonist discovers their power is getting worse
+  - The organization decides to eliminate the protagonist
+  - The protagonist becomes what they fought against
+  - The mentor reveals their true goal
+  - The protagonist gets a second chance, at a price
   climax:
   - The protagonist must choose who to save
   - The protagonist faces whoever has been pulling the strings from the start
@@ -28,6 +70,20 @@ milestones:
   - The protagonist pushes their power to the limit, whatever it costs
   - The protagonist gets the chance for revenge and decides what to do with it
   - The final showdown happens with no witnesses
+  - The protagonist hands the evidence to the press
+  - The protagonist walks alone into the enemy's lair
+  - The protagonist sacrifices their own reputation
+  - The protagonist confesses everything
+  - The protagonist and the enemy talk face to face
+  - The final job succeeds or fails, with no second chances
+  - The protagonist protects the one who betrayed them
+  - The protagonist gives up the power forever
+  - The protagonist confronts the enemy with their crimes
+  - The whole city watches the showdown live
+  - The protagonist decides not to shoot
+  - The protagonist turns themselves in to save the others
+  - The protagonist faces their old mentor
+  - The plan goes wrong and everyone must improvise
   epilogue:
   - Years later, someone tells the story differently
   - The protagonist starts over from scratch, somewhere else
@@ -35,6 +91,20 @@ milestones:
   - Two characters meet by chance and pretend not to recognize each other
   - The team meets at the usual bar, as if nothing happened
   - The protagonist finds a peace they didn't expect
+  - The protagonist opens a small shop in another town
+  - The protagonist gets out of prison and someone is waiting
+  - A letter arrives years later
+  - The protagonist teaches someone not to repeat their mistakes
+  - The case is closed, but the protagonist knows the truth
+  - The protagonist visits the enemy's grave
+  - The protagonist returns to their old job, changed
+  - The protagonist watches the city from the rooftop at dawn
+  - The protagonist turns down one last offer
+  - The protagonist gives back what they had taken
+  - The bar closes for good with one last drink
+  - The protagonist goes back to what they loved when young
+  - The power fades and the protagonist becomes ordinary again
+  - No one will ever know what really happened
 elements:
   character:
   - The detective a month from retirement
@@ -47,6 +117,16 @@ elements:
   - The old mentor who can still fight
   - The hitman who wants out
   - The bounty hunter
+  - The lawyer of lost causes
+  - The bartender who listens to everyone
+  - The corrupt cop
+  - The hacker who never leaves home
+  - The boss's widow
+  - The remorseful scientist
+  - The night taxi driver
+  - The heir to a big corporation
+  - The protected witness
+  - The night-shift nurse
   place:
   - The office after midnight
   - The bar that never closes
@@ -58,6 +138,16 @@ elements:
   - The construction site abandoned for years
   - The underground lab
   - The police station on the outskirts
+  - The morgue
+  - The highway service area
+  - The karaoke with private rooms
+  - The container port
+  - The lakeside villa
+  - The closed psychiatric hospital
+  - The ramen shop under the tracks
+  - The auction house
+  - The overpass
+  - The solitary cell
   object:
   - The envelope of cash
   - The contract already signed
@@ -69,6 +159,16 @@ elements:
   - The badge handed back
   - The one-way ticket
   - The closed case file
+  - The blurry photograph
+  - The debt ledger
+  - The engagement ring never given
+  - The medical record
+  - The USB stick
+  - The unlabeled pills
+  - The dead person's diary
+  - The resignation letter
+  - The kept bullet
+  - The hidden recorder
   event:
   - The layoff
   - The chase
@@ -80,6 +180,16 @@ elements:
   - The scandal in the papers
   - The diagnosis
   - The heist
+  - The arrest
+  - The blackout
+  - The wedding
+  - The fire
+  - The exchange
+  - The trial
+  - The shootout
+  - The jailbreak
+  - The beating
+  - The last night on the job
   power:
   - A power that eats away the memories of whoever uses it
   - Hears other people's thoughts and can't make it stop
@@ -91,3 +201,13 @@ elements:
   - A power that passes to whoever defeats its bearer
   - Takes another person's place for one day
   - Stops time for three seconds
+  - Slows the heartbeat of whoever they touch
+  - Always knows when someone is lying
+  - Erases a memory from whoever looks them in the eye
+  - Relives the last hour, once a day
+  - Absorbs other people's illnesses
+  - Controls machines with their mind
+  - Sees the future, but only misfortunes
+  - Grows stronger every time they lose something
+  - Makes everyone forget they exist
+  - Changes their face at will

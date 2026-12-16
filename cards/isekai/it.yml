@@ -5,18 +5,82 @@ elements:
   - La creatura mascotte
   - L'eroe convocato prima del protagonista
   - Il signore dei demoni stanco di combattere
+  - L'elfa diffidente
+  - Il nano mercante
+  - La principessa del regno
+  - Il cavaliere della guardia reale
+  - La strega della foresta
+  - Il guerriero del popolo bestia
+  - Il generale demoniaco
+  - La receptionist della gilda
+  - L'avventuriero veterano
+  - Il drago che si finge umano
+  - Lo slime parlante
+  - Il sacerdote corrotto
+  - L'altro reincarnato
+  - L'eroina della profezia
+  - Il prigioniero liberato
+  - Il negoziante che vende di tutto
   place:
   - La gilda degli avventurieri
   - Il dungeon senza fondo
   - Il tempio abbandonato
   - La foresta proibita
+  - La capitale del regno
+  - La torre del mago
+  - Il villaggio degli elfi
+  - Il castello del signore dei demoni
+  - La locanda dei viaggiatori
+  - La città sotterranea dei nani
+  - Il lago incantato
+  - La biblioteca reale
+  - Le pianure dei mostri
+  - L'accademia di magia
+  - Il mercato nero
+  - La terra di confine
+  - La fattoria fuori città
+  - L'arena dei mostri
+  - La nave volante
+  - Il santuario della dea
   object:
   - La finestra di stato
   - Il libro di incantesimi
   - Il talismano
   - Il cristallo del ritorno
+  - La spada leggendaria
+  - La borsa senza fondo
+  - La pozione di mana
+  - La tessera della gilda
+  - L'uovo di drago
+  - La mappa del dungeon
+  - Il cellulare del vecchio mondo
+  - La corona
+  - L'anello dell'eroe
+  - La pergamena di teletrasporto
+  - La pietra magica
+  - Il bastone del mago
+  - L'armatura incantata
+  - Il ricettario del vecchio mondo
+  - Il sigillo reale
+  - Il frammento di cristallo
   event:
   - La convocazione in un altro mondo
   - La morte improvvisa nel vecchio mondo
   - Il salto di livello
   - Un ricordo del vecchio mondo
+  - La prima missione della gilda
+  - Il primo mostro sconfitto
+  - L'incontro con la dea
+  - La scoperta di un'abilità esagerata
+  - La festa del raccolto
+  - L'attacco dei mostri al villaggio
+  - Il ballo a corte
+  - La prova dell'eroe
+  - Il tradimento del gruppo
+  - La fondazione di un villaggio
+  - L'apertura di un negozio
+  - Un nobile sfida il protagonista a duello
+  - Il risveglio del signore dei demoni
+  - L'esplorazione del dungeon
+  - La cena con il cibo del vecchio mondo
+  - La guerra tra regni

@@ -5,18 +5,82 @@ elements:
   - L'informatore
   - Il mercenario
   - Il generale spietato
+  - Il campione imbattuto
+  - Il vecchio soldato
+  - La spadaccina cieca
+  - L'assassino silenzioso
+  - Il monaco guerriero
+  - Il gigante gentile
+  - L'arciere sulla torre
+  - Il traditore pentito
+  - La comandante ribelle
+  - Il fabbro d'armi
+  - Il medico da campo
+  - Lo stratega in sedia a rotelle
+  - Il bruto con un codice d'onore
+  - Lo spadaccino errante
+  - L'allievo che ha superato il maestro
+  - Il nemico giurato
   place:
   - L'arena del torneo
   - Le rovine di una battaglia
   - La base segreta
   - Il dojo
+  - Il campo di battaglia innevato
+  - La fortezza assediata
+  - Il ponte di corda
+  - La cascata dell'allenamento
+  - Il cimitero delle spade
+  - La caserma
+  - Il ring clandestino
+  - La gola tra le montagne
+  - Il bosco di bambù
+  - La fucina
+  - Il castello del signore della guerra
+  - La trincea
+  - La piazza del duello
+  - Il tempio dei maestri
+  - La nave da guerra
+  - Il passo di montagna
   object:
   - La spada sigillata
   - Il rotolo proibito
   - La fascia sulla fronte
   - La benda sull'occhio
+  - L'armatura ammaccata
+  - Lo scudo del capitano
+  - I guanti da combattimento
+  - La lancia spezzata
+  - Il pugnale avvelenato
+  - L'elmo del nemico
+  - Lo stendardo
+  - La mappa del campo di battaglia
+  - Le bende insanguinate
+  - La spada di legno
+  - La pozione curativa
+  - Il tamburo di guerra
+  - La catena
+  - L'arco del maestro
+  - L'amuleto portafortuna
+  - I bracciali con i pesi
   event:
   - Allenamento intensivo
   - Combattimento
   - Trasformazione
   - Arriva un nuovo nemico
+  - Il duello
+  - L'assedio
+  - La ritirata
+  - L'imboscata nella nebbia
+  - La tregua
+  - La finale del torneo
+  - Il combattimento due contro uno
+  - Lo scontro tra maestri
+  - Il colpo mortale schivato per un soffio
+  - La rivincita
+  - Il colpo segreto
+  - La battaglia campale
+  - Il risveglio dopo la sconfitta
+  - La resa
+  - L'arma che si spezza
+  - Il grido di battaglia

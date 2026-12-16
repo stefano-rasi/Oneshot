@@ -7,6 +7,20 @@ milestones:
   - Il protagonista perde tutto in un solo giorno
   - Un incontro casuale stravolge la routine del protagonista
   - Il protagonista viene scelto per qualcosa che non voleva
+  - Il protagonista viene cacciato dal suo villaggio
+  - Il protagonista trova un'arma che nessuno riusciva a sollevare
+  - Il protagonista viene salvato da uno sconosciuto leggendario
+  - Il protagonista sogna di diventare il più forte di tutti
+  - Il protagonista viene scartato all'esame che aspettava da anni
+  - Il protagonista eredita il negozio di famiglia in rovina
+  - Il protagonista nasce senza il dono che tutti hanno
+  - Il protagonista trova una creatura ferita e decide di curarla
+  - Il protagonista sfida qualcuno molto più forte e perde
+  - Un vecchio maestro sceglie il protagonista come ultimo allievo
+  - Il protagonista si imbarca di nascosto su una nave
+  - Il villaggio del protagonista viene attaccato
+  - Il protagonista riceve una lettera da un genitore scomparso
+  - Il protagonista si iscrive a un'accademia per combattenti
   incident:
   - Compare un rivale più forte in tutto
   - Qualcuno a cui il protagonista tiene scompare
@@ -14,6 +28,20 @@ milestones:
   - Si risveglia un'antica minaccia
   - Il protagonista infrange una regola che non doveva
   - Arriva un messaggio da qualcuno che non dovrebbe esistere
+  - Il maestro del protagonista viene sconfitto davanti ai suoi occhi
+  - Il protagonista viene accusato di un crimine che non ha commesso
+  - Una taglia viene messa sulla testa del protagonista
+  - Il protagonista scopre che il suo potere attira i nemici
+  - Un amico viene rapito da una banda
+  - Il protagonista deve attraversare un territorio proibito
+  - Il rivale salva la vita al protagonista
+  - Il protagonista viene sfidato davanti a tutta la città
+  - Un mostro attacca durante una festa
+  - Il protagonista trova un indizio sul passato dei suoi genitori
+  - Il protagonista perde il controllo del suo potere e ferisce qualcuno
+  - Il protagonista stringe un patto con una creatura pericolosa
+  - Arriva l'ordine di arrestare il maestro
+  - Il protagonista scopre di essere ricercato da un'antica setta
   turning_point:
   - Torna qualcuno che il protagonista credeva morto
   - Un alleato si rivela un traditore
@@ -21,6 +49,20 @@ milestones:
   - Si scopre un legame segreto tra protagonista e nemico
   - Il protagonista subisce una sconfitta schiacciante
   - L'obiettivo era sbagliato fin dall'inizio
+  - Il maestro rivela di aver mentito su tutto
+  - Il protagonista scopre di essere l'erede del nemico
+  - Il rivale passa dalla parte del nemico
+  - La squadra si divide dopo una lite
+  - Il protagonista scopre che il suo potere viene dal nemico
+  - Tutti credono che il protagonista sia morto
+  - Un nemico sconfitto chiede aiuto al protagonista
+  - La città che il protagonista proteggeva viene distrutta
+  - Il protagonista trova un nuovo maestro in un luogo inaspettato
+  - Il protagonista ricorda qualcosa che aveva dimenticato
+  - La promessa fatta all'inizio diventa impossibile da mantenere
+  - Il nemico offre al protagonista ciò che desidera di più
+  - Il protagonista si allena in segreto per un anno
+  - Il protagonista viene salvato da chi aveva sempre deriso
   climax:
   - Scontro finale con chi stava dietro a tutto
   - Il protagonista deve scegliere tra due cose che ama
@@ -28,6 +70,20 @@ milestones:
   - Il protagonista supera il proprio limite
   - Qualcuno si sacrifica
   - La verità viene rivelata davanti a tutti
+  - Il protagonista combatte fianco a fianco con il rivale
+  - Il protagonista usa la tecnica del maestro e la supera
+  - L'intera città si schiera con il protagonista
+  - Il protagonista convince il nemico a fermarsi senza combattere
+  - Il protagonista rinuncia al suo potere per salvare qualcuno
+  - Il sigillo si spezza e la minaccia antica si libera
+  - Il protagonista combatte contro una persona che ama
+  - Il torneo arriva alla finale
+  - Il protagonista affronta il lato oscuro di sé
+  - Un nemico sconfitto torna per aiutare
+  - Il protagonista combatte ferito, contro ogni previsione
+  - Il protagonista corre contro il tempo per salvare la città
+  - La promessa fatta all'inizio dà la forza di rialzarsi
+  - Il maestro combatte la sua ultima battaglia
   epilogue:
   - Anni dopo, i personaggi si ritrovano nello stesso posto
   - Il protagonista mantiene una promessa
@@ -35,6 +91,20 @@ milestones:
   - Il protagonista parte per un nuovo viaggio
   - La vita torna normale, ma qualcosa è cambiato per sempre
   - Un'ultima tavola lascia intuire una nuova minaccia
+  - Il protagonista diventa il maestro di qualcun altro
+  - Una festa riunisce tutti i personaggi
+  - Il protagonista torna al villaggio da eroe
+  - Il protagonista visita la tomba di chi non ce l'ha fatta
+  - Il nemico sconfitto ricomincia una vita onesta
+  - Il protagonista riceve il titolo che sognava
+  - La squadra si separa, ma ognuno conserva un ricordo
+  - Il protagonista rifiuta il titolo e torna a casa
+  - Un bambino del villaggio imita la tecnica del protagonista
+  - Il protagonista consegna finalmente la lettera
+  - Il protagonista e il maestro bevono il tè in silenzio
+  - Il mondo ricostruisce ciò che era stato distrutto
+  - Il protagonista appende la sua arma al muro
+  - Una foto di gruppo chiude la storia
 elements:
   character:
   - Il rivale arrogante
@@ -47,6 +117,16 @@ elements:
   - Il re tiranno
   - L'organizzazione nell'ombra
   - La squadra rivale
+  - Il guardiano del cancello
+  - La guaritrice di campagna
+  - Il pirata dal cuore d'oro
+  - Il campione in carica
+  - Lo spirito che vive in un'arma
+  - Il fabbro burbero
+  - La principessa in fuga
+  - Il gemello malvagio
+  - Il vecchio mercante chiacchierone
+  - Il capitano della guardia
   place:
   - La nave
   - L'isola che non è sulle mappe
@@ -58,6 +138,16 @@ elements:
   - La stazione dell'ultimo treno
   - Il ponte sul fiume
   - La casa d'infanzia
+  - La foresta degli spiriti
+  - La torre in cima al mondo
+  - L'arena sotterranea
+  - Il tempio sulla montagna
+  - La città fortificata
+  - Il mercato galleggiante
+  - Il campo di addestramento
+  - Il castello in rovina
+  - La grotta del drago
+  - Il faro abbandonato
   object:
   - La mappa incompleta
   - Il manifesto con la taglia
@@ -69,6 +159,16 @@ elements:
   - La chiave antica
   - La medaglia
   - Il vecchio orologio
+  - La spada spezzata
+  - La sciarpa del maestro
+  - Il rotolo della tecnica
+  - La pietra luminosa
+  - La profezia incisa nella pietra
+  - La bussola che non indica il nord
+  - L'uovo misterioso
+  - Il sacchetto di monete
+  - La bandiera della squadra
+  - La ciotola di ramen
   event:
   - L'esame di ammissione
   - Il salto temporale
@@ -80,6 +180,16 @@ elements:
   - Patto
   - Sogno premonitore
   - Tempesta
+  - Il torneo
+  - L'agguato
+  - La festa per la vittoria
+  - L'allenamento sotto la cascata
+  - Il duello all'alba
+  - La caduta
+  - Il ritorno a casa
+  - Il giuramento
+  - La rissa in taverna
+  - L'eclissi
   power:
   - Un potere che ha un prezzo
   - Copia le tecniche altrui
@@ -91,3 +201,13 @@ elements:
   - Un'arma che sceglie il suo padrone
   - Legge le intenzioni degli avversari
   - Un potere ereditato da un antenato
+  - Evoca una creatura alleata
+  - Si muove più veloce del suono
+  - Assorbe gli attacchi e li restituisce
+  - Parla con gli animali
+  - Crea scudi di pura energia
+  - Crea copie di sé stesso
+  - Guarisce gli altri ma non sé stesso
+  - Un potere che cresce con la rabbia
+  - Vede il punto debole di ogni cosa
+  - Si trasforma in una bestia

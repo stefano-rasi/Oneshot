@@ -15,10 +15,12 @@ Le regole sono le stesse per entrambi i set, e le espansioni di genere si aggiun
 
 Ogni set base contiene:
 
-* *Mazzo Milestone*: 30 carte, 6 per ognuna delle 5 tappe (Inizio, Incidente, Svolta, Climax, Epilogo).
-* *Mazzo Elementi*: 50 carte di 5 tipi (Personaggio, Luogo, Oggetto, Evento, Potere), 10 per tipo.
+* *Mazzo Milestone*: 100 carte, 20 per ognuna delle 5 tappe (Inizio, Incidente, Svolta, Climax, Epilogo).
+* *Mazzo Elementi*: 100 carte di 5 tipi (Personaggio, Luogo, Oggetto, Evento, Potere), 20 per tipo.
 
-A parte ci sono le *espansioni di genere*: 16 Elementi ciascuna (4 per tipo, per ora senza Poteri). Ogni carta porta l'icona del suo genere.
+A parte ci sono le *espansioni di genere*: 80 Elementi ciascuna (20 per tipo, per ora senza Poteri). Ogni carta porta l'icona del suo genere.
+
+In una partita non si usano tutte le carte: in Preparazione se ne pesca a caso una parte da ogni set, così ogni partita è diversa.
 
 Una carta *Potere* si gioca come le altre: chi la gioca la dà a un personaggio della storia (nuovo o già presente) e racconta come si manifesta.
 
@@ -45,9 +47,9 @@ L'icona serve a riconoscere e separare le carte dopo averle mescolate.
 ** *solo set base*: 50 Elementi;
 ** *set base + 1 espansione*: 66 Elementi;
 ** *set base + 2 espansioni*: 82 Elementi, ad esempio Scuola + Combattimento.
-. Mescolate insieme gli Elementi scelti. Ognuno pesca 5 carte.
+. Formate il mazzo Elementi: mescolate a parte gli Elementi di ogni set scelto e pescatene a caso 50 dal set base e 16 da ogni espansione (20 da 🔞 Hentai). Mescolate insieme le carte pescate e rimettete le altre nella scatola. Ognuno pesca 5 carte.
 . Togliete carte dal mazzo Elementi in base alla difficoltà: nessuna (facile), 10 (normale), 20 (difficile). Con espansioni aggiungete 5 carte tolte per ogni espansione (normale) o 10 (difficile).
-. Prendete le Milestone del set base scelto, dividetele per tappa in 5 mazzetti coperti e mescolateli.
+. Prendete le Milestone del set base scelto e dividetele per tappa. Mescolate ogni tappa e pescatene a caso 6 carte: sono i 5 mazzetti coperti. Rimettete le altre nella scatola.
 . Rivelate una Milestone Inizio: è l'obiettivo del primo capitolo. Comincia chi ha letto un manga più di recente.
 . Disegnate insieme la copertina (vedi sotto), poi chi comincia gioca la prima carta.
 
@@ -114,7 +116,7 @@ Valgono le regole normali, con queste differenze.
 
 === Preparazione
 
-. Scegli il set base e le espansioni e mescola gli Elementi come al solito. Pesca 5 carte.
+. Scegli il set base e le espansioni e forma il mazzo Elementi come al solito. Pesca 5 carte.
 . Togli carte dal mazzo Elementi in base alla difficoltà: 10 (facile), 20 (normale), 30 (difficile).
 . Prepara i 5 mazzetti Milestone e rivela una Milestone Inizio.
 . *Copertina*: gira le prime 3 carte del mazzo Elementi come spunto e scrivi chi è il protagonista e dove si svolge la storia. Servono almeno il nome e cosa desidera il protagonista. Poi rimetti le 3 carte in fondo al mazzo.
@@ -141,7 +143,7 @@ Malizia, imbarazzo e tensione: si allude, si arrossisce, si viene interrotti sul
 
 === 🔞 Hentai
 
-Qui le scene si raccontano davvero, senza tagli. È pensata per un tavolo di adulti che la sceglie apposta, e si combina bene con 🔥 Ecchi: l'Ecchi costruisce la tensione, l'Hentai la scioglie. Ha 20 Elementi invece di 16, perché aggiunge un tipo di carta: il *Costume*.
+Qui le scene si raccontano davvero, senza tagli. È pensata per un tavolo di adulti che la sceglie apposta, e si combina bene con 🔥 Ecchi: l'Ecchi costruisce la tensione, l'Hentai la scioglie. Ha 100 Elementi invece di 80, perché aggiunge un tipo di carta: il *Costume*.
 
 Un *Costume* si gioca come un Potere: chi lo gioca lo fa indossare a un personaggio della storia e racconta come gli cambia l'atteggiamento.
 
@@ -167,7 +169,7 @@ Da provare una alla volta; quelle che funzionano diventano standard.
 . *Interruzioni*: carte Flashback e Onomatopea giocabili fuori turno per ribaltare la scena.
 . *Sondaggio dei lettori*: a fine capitolo si vota la "tavola migliore" e il vincitore prende punti popolarità.
 . *Altre espansioni*: 👻 Horror.
-. *Poteri nelle espansioni*: aggiungere 4 carte Potere a ogni espansione di genere.
+. *Poteri nelle espansioni*: aggiungere 20 carte Potere a ogni espansione di genere.
 . *Milestone di genere*: qualche Milestone specifica per ogni espansione, da aggiungere ai mazzetti del set base.
 . *Niente finali puliti* (Seinen): per chiudere un capitolo, chi racconta l'arrivo alla Milestone deve dire anche cosa si perde per arrivarci (una persona, un'occasione, un'illusione).
 . *Pausa di metà serie*: all'inizio di ogni nuova stagione si rimescola nel mazzo Elementi metà degli scarti, per serie ancora più lunghe.

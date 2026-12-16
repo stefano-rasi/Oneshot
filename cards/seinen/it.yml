@@ -7,6 +7,20 @@ milestones:
   - Il protagonista eredita qualcosa che in molti vogliono
   - Il protagonista si sveglia con un potere, e qualcuno lo sta già cercando
   - Una telefonata nel cuore della notte cambia tutto
+  - Il protagonista esce di prigione dopo dieci anni
+  - Il protagonista trova un cadavere nel suo appartamento
+  - Il protagonista riceve un'offerta che non può rifiutare
+  - Il protagonista scopre che il suo capo è scomparso
+  - Il protagonista vince una somma enorme che non può spendere
+  - Il protagonista viene scambiato per qualcun altro
+  - Il protagonista torna a casa per il funerale del padre
+  - Il protagonista viene cacciato dalla polizia
+  - Il protagonista trova una lettera indirizzata a sé, scritta da un estraneo
+  - Il protagonista sopravvive a un incidente in cui sono morti tutti
+  - Il protagonista apre un locale con gli ultimi risparmi
+  - Il protagonista si sveglia senza ricordare l'ultima settimana
+  - Il protagonista accetta di custodire un pacco per una notte
+  - Il protagonista viene trasferito in un ufficio dimenticato
   incident:
   - Il protagonista viene reclutato da un'organizzazione che non conosce
   - Qualcuno offre al protagonista una via d'uscita facile
@@ -14,6 +28,20 @@ milestones:
   - Un vecchio errore del protagonista viene a galla
   - Una persona di cui il protagonista si fida ha una doppia vita
   - Il protagonista mette insieme una squadra di persone improbabili
+  - Il protagonista deve una somma che non può pagare
+  - Un testimone chiave viene ucciso
+  - Il protagonista scopre di essere sorvegliato
+  - Il protagonista accetta il primo lavoro sporco
+  - Qualcuno vede il potere del protagonista
+  - Il protagonista ritrova un vecchio amore sposato con un nemico
+  - Un'indagine chiusa viene riaperta
+  - Il protagonista viene incastrato
+  - Un collega muore in circostanze strane
+  - Il protagonista ruba alla persona sbagliata
+  - Qualcuno che conosce il passato del protagonista si fa vivo
+  - Il protagonista copre il crimine di un amico
+  - Il protagonista finisce in mezzo a una guerra tra bande
+  - Un esperimento segreto sfugge di mano
   turning_point:
   - Il protagonista deve allearsi con chi combatteva
   - Chi sembrava il nemico aveva le sue ragioni
@@ -21,6 +49,20 @@ milestones:
   - Il protagonista ottiene ciò che voleva, e non basta
   - Il protagonista viene tradito da chi ha aiutato
   - Il potere del protagonista mostra il suo vero prezzo
+  - Il protagonista scopre di aver lavorato per il nemico
+  - La persona da proteggere era il colpevole
+  - Il protagonista perde l'unica prova
+  - Il protagonista uccide per la prima volta
+  - Un alleato muore per colpa del protagonista
+  - Tutti credono che il protagonista sia colpevole
+  - Il protagonista scopre la verità sul proprio passato
+  - Il nemico salva la vita al protagonista
+  - Il protagonista rinuncia a tutto e sparisce
+  - Il protagonista scopre che il suo potere sta peggiorando
+  - L'organizzazione decide di eliminare il protagonista
+  - Il protagonista diventa ciò che combatteva
+  - Il mentore rivela il suo vero obiettivo
+  - Il protagonista ottiene una seconda occasione, a un prezzo
   climax:
   - Il protagonista deve scegliere chi salvare
   - Il protagonista affronta chi ha mosso i fili fin dall'inizio
@@ -28,6 +70,20 @@ milestones:
   - Il protagonista usa il suo potere al massimo, costi quel che costi
   - Il protagonista ha l'occasione di vendicarsi e decide cosa farne
   - Lo scontro finale avviene senza testimoni
+  - Il protagonista consegna le prove alla stampa
+  - Il protagonista entra da solo nel covo del nemico
+  - Il protagonista sacrifica la propria reputazione
+  - Il protagonista confessa tutto
+  - Il protagonista e il nemico si parlano faccia a faccia
+  - L'ultimo colpo riesce o fallisce, senza seconde possibilità
+  - Il protagonista protegge chi lo ha tradito
+  - Il protagonista rinuncia al potere per sempre
+  - Il protagonista mette il nemico davanti alle sue colpe
+  - La città intera assiste allo scontro in diretta
+  - Il protagonista decide di non sparare
+  - Il protagonista si consegna per salvare gli altri
+  - Il protagonista affronta il suo vecchio mentore
+  - Il piano va storto e bisogna improvvisare
   epilogue:
   - Anni dopo, qualcuno racconta la storia in modo diverso
   - Il protagonista ricomincia da zero, altrove
@@ -35,6 +91,20 @@ milestones:
   - Due personaggi si incontrano per caso e fingono di non riconoscersi
   - La squadra si ritrova al solito bar, come se niente fosse
   - Il protagonista trova una pace che non si aspettava
+  - Il protagonista apre un piccolo negozio in un'altra città
+  - Il protagonista esce di prigione e qualcuno lo aspetta
+  - Una lettera arriva anni dopo
+  - Il protagonista insegna a qualcuno a non ripetere i suoi errori
+  - Il caso viene archiviato, ma il protagonista conosce la verità
+  - Il protagonista visita la tomba del nemico
+  - Il protagonista torna al lavoro di sempre, cambiato
+  - Il protagonista guarda la città dal tetto, all'alba
+  - Il protagonista rifiuta un'ultima offerta
+  - Il protagonista restituisce ciò che aveva preso
+  - Il bar chiude per sempre con un ultimo bicchiere
+  - Il protagonista torna a fare ciò che amava da giovane
+  - Il potere svanisce e il protagonista torna normale
+  - Nessuno saprà mai cosa è successo davvero
 elements:
   character:
   - Il detective a un mese dalla pensione
@@ -47,6 +117,16 @@ elements:
   - Il vecchio mentore che sa ancora combattere
   - Il killer che vuole smettere
   - La cacciatrice di taglie
+  - L'avvocato delle cause perse
+  - La barista che ascolta tutti
+  - Il poliziotto corrotto
+  - L'hacker che non esce mai di casa
+  - La vedova del boss
+  - Lo scienziato pentito
+  - Il tassista notturno
+  - L'erede di una grande azienda
+  - Il testimone sotto protezione
+  - L'infermiera del turno di notte
   place:
   - L'ufficio dopo mezzanotte
   - Il bar che non chiude mai
@@ -58,6 +138,16 @@ elements:
   - Il cantiere fermo da anni
   - Il laboratorio clandestino
   - Il commissariato di periferia
+  - L'obitorio
+  - L'area di servizio in autostrada
+  - Il karaoke con le stanze private
+  - Il porto dei container
+  - La villa sul lago
+  - L'ospedale psichiatrico chiuso
+  - Il ristorante di ramen sotto i binari
+  - La sala d'aste
+  - Il cavalcavia
+  - La cella d'isolamento
   object:
   - La busta di contanti
   - Il contratto già firmato
@@ -69,6 +159,16 @@ elements:
   - Il distintivo restituito
   - Il biglietto di sola andata
   - Il fascicolo archiviato
+  - La fotografia sfocata
+  - Il registro dei debiti
+  - L'anello di fidanzamento mai dato
+  - La cartella clinica
+  - La chiavetta USB
+  - Le pillole senza etichetta
+  - Il diario di chi è morto
+  - La lettera di dimissioni
+  - Il proiettile conservato
+  - Il registratore nascosto
   event:
   - Il licenziamento
   - L'inseguimento
@@ -80,6 +180,16 @@ elements:
   - Lo scandalo sui giornali
   - La diagnosi
   - Il colpo
+  - L'arresto
+  - Il blackout
+  - Il matrimonio
+  - L'incendio
+  - Lo scambio
+  - Il processo
+  - La sparatoria
+  - L'evasione
+  - Il pestaggio
+  - L'ultima notte di lavoro
   power:
   - Un potere che consuma i ricordi di chi lo usa
   - Sente i pensieri altrui e non può smettere
@@ -91,3 +201,13 @@ elements:
   - Un potere che passa a chi sconfigge il portatore
   - Prende il posto di un'altra persona per un giorno
   - Ferma il tempo per tre secondi
+  - Rallenta il battito di chi tocca
+  - Sa sempre quando qualcuno mente
+  - Cancella un ricordo a chi lo guarda negli occhi
+  - Rivive l'ultima ora, una volta al giorno
+  - Assorbe le malattie degli altri
+  - Controlla le macchine con la mente
+  - Vede il futuro, ma solo le disgrazie
+  - Diventa più forte ogni volta che perde qualcosa
+  - Fa dimenticare a tutti di esistere
+  - Cambia volto a piacimento

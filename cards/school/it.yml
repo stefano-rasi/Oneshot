@@ -5,18 +5,82 @@ elements:
   - Lo studente trasferito
   - La presidente del consiglio studentesco
   - Il professore svogliato
+  - Il capitano del club sportivo
+  - La rappresentante di classe
+  - Il bullo che nasconde un segreto
+  - La bibliotecaria della scuola
+  - Il gemello nella classe accanto
+  - Lo studente che dorme sempre in classe
+  - Il preside severo
+  - Il kohai che ammira tutti
+  - Il genio che non studia mai
+  - La nuova insegnante
+  - Il bidello che sa tutto
+  - Il fantasma della scuola
+  - Lo studente sempre in punizione
+  - La stella del club di teatro
+  - Il fratello maggiore iperprotettivo
+  - Il vicepresidente del consiglio studentesco
   place:
   - Il tetto della scuola
   - La palestra dopo le lezioni
   - L'aula del club
   - L'infermeria
+  - La biblioteca
+  - Il cortile con il ciliegio
+  - La stazione prima della scuola
+  - La piscina
+  - Il laboratorio di scienze
+  - L'aula di musica
+  - Il negozio di dolci vicino alla scuola
+  - Il magazzino degli attrezzi
+  - L'aula vuota al tramonto
+  - Il campo da baseball
+  - La mensa
+  - La sala del consiglio studentesco
+  - La strada del ritorno
+  - Il dormitorio
+  - Il santuario dietro la scuola
+  - L'ingresso con gli armadietti delle scarpe
   object:
   - Il bento
   - La lettera nell'armadietto
   - La pagella
   - Il distintivo del club
+  - Il quaderno degli appunti
+  - Il regolamento del club
+  - La foto di classe
+  - L'annuario
+  - Il modulo di iscrizione al club
+  - La chiave del tetto
+  - Il fischietto dell'allenatore
+  - Il diploma
+  - Il bottone della divisa
+  - Il compito copiato
+  - La capsula del tempo
+  - Il giornalino della scuola
+  - Il trofeo del club
+  - Il cellulare sequestrato
+  - La bicicletta
+  - Il ventaglio del festival
   event:
   - Gli esami
   - La gita scolastica
   - Il festival della scuola
   - La punizione dopo le lezioni
+  - La cerimonia d'ingresso
+  - Il torneo sportivo
+  - Le elezioni del consiglio studentesco
+  - Il colloquio con i genitori
+  - La recita
+  - Il campo estivo del club
+  - La cerimonia del diploma
+  - Il cambio di posto in classe
+  - La prova di coraggio
+  - Il giorno delle pulizie
+  - Lo scioglimento del club
+  - La giornata sportiva
+  - Il compito in classe a sorpresa
+  - La scommessa tra club rivali
+  - Il ritiro per studiare
+  - Il primo giorno di scuola

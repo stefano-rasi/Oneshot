@@ -5,18 +5,82 @@ elements:
   - The informant
   - The mercenary
   - The ruthless general
+  - The undefeated champion
+  - The old soldier
+  - The blind swordswoman
+  - The silent assassin
+  - The warrior monk
+  - The gentle giant
+  - The archer on the tower
+  - The repentant traitor
+  - The rebel commander
+  - The weaponsmith
+  - The field medic
+  - The strategist in a wheelchair
+  - The brute with a code of honor
+  - The wandering swordsman
+  - The student who surpassed the master
+  - The sworn enemy
   place:
   - The tournament arena
   - The ruins of a battle
   - The secret base
   - The dojo
+  - The snowy battlefield
+  - The besieged fortress
+  - The rope bridge
+  - The training waterfall
+  - The graveyard of swords
+  - The barracks
+  - The underground ring
+  - The mountain gorge
+  - The bamboo grove
+  - The forge
+  - The warlord's castle
+  - The trench
+  - The dueling square
+  - The temple of masters
+  - The warship
+  - The mountain pass
   object:
   - The sealed sword
   - The forbidden scroll
   - The headband
   - The eyepatch
+  - The dented armor
+  - The captain's shield
+  - The fighting gloves
+  - The broken spear
+  - The poisoned dagger
+  - The enemy's helmet
+  - The banner
+  - The battlefield map
+  - The bloodied bandages
+  - The wooden sword
+  - The healing potion
+  - The war drum
+  - The chain
+  - The master's bow
+  - The lucky amulet
+  - The weighted bracelets
   event:
   - Intensive training
   - Fight
   - Transformation
   - A new enemy arrives
+  - The duel
+  - The siege
+  - The retreat
+  - The ambush in the fog
+  - The truce
+  - The tournament final
+  - The two-on-one fight
+  - The clash of masters
+  - The fatal blow dodged by a hair
+  - The rematch
+  - The secret strike
+  - The pitched battle
+  - Waking up after defeat
+  - The surrender
+  - The weapon breaks
+  - The battle cry

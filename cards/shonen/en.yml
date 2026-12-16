@@ -7,6 +7,20 @@ milestones:
   - The protagonist loses everything in a single day
   - A chance meeting upends the protagonist's routine
   - The protagonist is chosen for something they never wanted
+  - The protagonist is driven out of their village
+  - The protagonist finds a weapon no one could lift
+  - The protagonist is saved by a legendary stranger
+  - The protagonist dreams of becoming the strongest of all
+  - The protagonist fails the exam they waited years for
+  - The protagonist inherits the family's failing shop
+  - The protagonist is born without the gift everyone else has
+  - The protagonist finds a wounded creature and decides to heal it
+  - The protagonist challenges someone far stronger and loses
+  - An old master chooses the protagonist as their last student
+  - The protagonist stows away on a ship
+  - The protagonist's village is attacked
+  - The protagonist receives a letter from a missing parent
+  - The protagonist enrolls in an academy for fighters
   incident:
   - A rival appears who is better at everything
   - Someone the protagonist cares about disappears
@@ -14,6 +28,20 @@ milestones:
   - An ancient threat awakens
   - The protagonist breaks a rule they shouldn't have
   - A message arrives from someone who shouldn't exist
+  - The protagonist's master is defeated before their eyes
+  - The protagonist is accused of a crime they didn't commit
+  - A bounty is put on the protagonist's head
+  - The protagonist discovers their power attracts enemies
+  - A friend is kidnapped by a gang
+  - The protagonist must cross a forbidden territory
+  - The rival saves the protagonist's life
+  - The protagonist is challenged in front of the whole city
+  - A monster attacks during a festival
+  - The protagonist finds a clue about their parents' past
+  - The protagonist loses control of their power and hurts someone
+  - The protagonist makes a pact with a dangerous creature
+  - The order comes to arrest the master
+  - The protagonist learns an ancient cult is hunting them
   turning_point:
   - Someone the protagonist thought was dead returns
   - An ally turns out to be a traitor
@@ -21,6 +49,20 @@ milestones:
   - A secret bond between protagonist and enemy comes to light
   - The protagonist suffers a crushing defeat
   - The goal was wrong from the very start
+  - The master reveals they lied about everything
+  - The protagonist discovers they are the enemy's heir
+  - The rival switches to the enemy's side
+  - The team splits up after a fight
+  - The protagonist discovers their power comes from the enemy
+  - Everyone believes the protagonist is dead
+  - A defeated enemy asks the protagonist for help
+  - The city the protagonist protected is destroyed
+  - The protagonist finds a new master in an unexpected place
+  - The protagonist remembers something they had forgotten
+  - The promise made at the start becomes impossible to keep
+  - The enemy offers the protagonist what they want most
+  - The protagonist trains in secret for a year
+  - The protagonist is saved by someone they always mocked
   climax:
   - Final battle with whoever was behind it all
   - The protagonist must choose between two things they love
@@ -28,6 +70,20 @@ milestones:
   - The protagonist breaks past their own limit
   - Someone sacrifices themselves
   - The truth is revealed in front of everyone
+  - The protagonist fights side by side with the rival
+  - The protagonist uses the master's technique and surpasses it
+  - The whole city takes the protagonist's side
+  - The protagonist convinces the enemy to stop without fighting
+  - The protagonist gives up their power to save someone
+  - The seal breaks and the ancient threat is unleashed
+  - The protagonist fights someone they love
+  - The tournament reaches the final
+  - The protagonist faces their own dark side
+  - A defeated enemy returns to help
+  - The protagonist fights wounded, against all odds
+  - The protagonist races against time to save the city
+  - The promise made at the start gives the strength to get back up
+  - The master fights their last battle
   epilogue:
   - Years later, the characters meet again in the same place
   - The protagonist keeps a promise
@@ -35,6 +91,20 @@ milestones:
   - The protagonist sets off on a new journey
   - Life goes back to normal, but something has changed forever
   - One last page hints at a new threat
+  - The protagonist becomes someone else's master
+  - A party brings all the characters together
+  - The protagonist returns to the village a hero
+  - The protagonist visits the grave of someone who didn't make it
+  - The defeated enemy starts an honest life
+  - The protagonist receives the title they dreamed of
+  - The team parts ways, but each keeps a keepsake
+  - The protagonist turns down the title and goes home
+  - A child from the village imitates the protagonist's technique
+  - The protagonist finally delivers the letter
+  - The protagonist and the master drink tea in silence
+  - The world rebuilds what was destroyed
+  - The protagonist hangs their weapon on the wall
+  - A group photo closes the story
 elements:
   character:
   - The arrogant rival
@@ -47,6 +117,16 @@ elements:
   - The tyrant king
   - The shadow organization
   - The rival team
+  - The gatekeeper
+  - The country healer
+  - The pirate with a heart of gold
+  - The reigning champion
+  - The spirit living inside a weapon
+  - The grumpy blacksmith
+  - The runaway princess
+  - The evil twin
+  - The chatty old merchant
+  - The captain of the guard
   place:
   - The ship
   - The island that isn't on any map
@@ -58,6 +138,16 @@ elements:
   - The last train station
   - The bridge over the river
   - The childhood home
+  - The spirit forest
+  - The tower at the top of the world
+  - The underground arena
+  - The mountain temple
+  - The walled city
+  - The floating market
+  - The training ground
+  - The ruined castle
+  - The dragon's cave
+  - The abandoned lighthouse
   object:
   - The incomplete map
   - The wanted poster
@@ -69,6 +159,16 @@ elements:
   - The ancient key
   - The medal
   - The old clock
+  - The broken sword
+  - The master's scarf
+  - The technique scroll
+  - The glowing stone
+  - The prophecy carved in stone
+  - The compass that doesn't point north
+  - The mysterious egg
+  - The pouch of coins
+  - The team flag
+  - The bowl of ramen
   event:
   - The entrance exam
   - The time skip
@@ -80,6 +180,16 @@ elements:
   - Pact
   - Prophetic dream
   - Storm
+  - The tournament
+  - The ambush
+  - The victory party
+  - Training under the waterfall
+  - The duel at dawn
+  - The fall
+  - The return home
+  - The oath
+  - The tavern brawl
+  - The eclipse
   power:
   - A power that comes at a price
   - Copies other people's techniques
@@ -91,3 +201,13 @@ elements:
   - A weapon that chooses its master
   - Reads opponents' intentions
   - A power inherited from an ancestor
+  - Summons an allied creature
+  - Moves faster than sound
+  - Absorbs attacks and sends them back
+  - Talks to animals
+  - Creates shields of pure energy
+  - Creates copies of themselves
+  - Heals others but not themselves
+  - A power that grows with rage
+  - Sees the weak point of everything
+  - Transforms into a beast

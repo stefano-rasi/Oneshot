@@ -5,18 +5,82 @@ elements:
   - The mascot creature
   - The hero summoned before the protagonist
   - The demon lord tired of fighting
+  - The wary elf
+  - The dwarf merchant
+  - The kingdom's princess
+  - The royal guard knight
+  - The forest witch
+  - The beastfolk warrior
+  - The demon general
+  - The guild receptionist
+  - The veteran adventurer
+  - The dragon pretending to be human
+  - The talking slime
+  - The corrupt priest
+  - The other reincarnated person
+  - The heroine of the prophecy
+  - The freed prisoner
+  - The shopkeeper who sells everything
   place:
   - The adventurers' guild
   - The bottomless dungeon
   - The abandoned temple
   - The forbidden forest
+  - The royal capital
+  - The wizard's tower
+  - The elven village
+  - The demon lord's castle
+  - The travelers' inn
+  - The dwarves' underground city
+  - The enchanted lake
+  - The royal library
+  - The monster plains
+  - The magic academy
+  - The black market
+  - The borderlands
+  - The farm outside town
+  - The monster arena
+  - The flying ship
+  - The goddess's shrine
   object:
   - The status window
   - The spellbook
   - The talisman
   - The crystal of return
+  - The legendary sword
+  - The bottomless bag
+  - The mana potion
+  - The guild card
+  - The dragon egg
+  - The dungeon map
+  - The phone from the old world
+  - The crown
+  - The hero's ring
+  - The teleportation scroll
+  - The magic stone
+  - The wizard's staff
+  - The enchanted armor
+  - The recipe book from the old world
+  - The royal seal
+  - The crystal shard
   event:
   - The summoning to another world
   - The sudden death in the old world
   - The level up
   - A memory of the old world
+  - The first guild quest
+  - The first monster defeated
+  - Meeting the goddess
+  - Discovering an overpowered skill
+  - The harvest festival
+  - The monster attack on the village
+  - The court ball
+  - The hero's trial
+  - The party's betrayal
+  - Founding a village
+  - Opening a shop
+  - A noble challenges the protagonist to a duel
+  - The demon lord awakens
+  - Exploring the dungeon
+  - A dinner with food from the old world
+  - The war between kingdoms

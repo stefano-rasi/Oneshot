@@ -15,10 +15,12 @@ The rules are the same for both sets, and the genre expansions can be added to e
 
 Each base set contains:
 
-* *Milestone deck*: 30 cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
-* *Element deck*: 50 cards in 5 types (Character, Place, Object, Event, Power), 10 of each.
+* *Milestone deck*: 100 cards, 20 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
+* *Element deck*: 100 cards in 5 types (Character, Place, Object, Event, Power), 20 of each.
 
-Separately there are the *genre expansions*: 16 Elements each (4 per type, no Powers for now). Every card carries the icon of its genre.
+Separately there are the *genre expansions*: 80 Elements each (20 per type, no Powers for now). Every card carries the icon of its genre.
+
+A game doesn't use every card: during Setup you draw a random part of each set, so every game is different.
 
 A *Power* card is played like any other: whoever plays it gives it to a character in the story (new or already present) and describes how it shows itself.
 
@@ -45,9 +47,9 @@ The icon lets you recognize and separate the cards after shuffling them together
 ** *base set only*: 50 Elements;
 ** *base set + 1 expansion*: 66 Elements;
 ** *base set + 2 expansions*: 82 Elements, for example School + Battle.
-. Shuffle the chosen Elements together. Each player draws 5 cards.
+. Build the Element deck: shuffle the Elements of each chosen set separately and draw 50 at random from the base set and 16 from each expansion (20 from 🔞 Hentai). Shuffle the drawn cards together and put the rest back in the box. Each player draws 5 cards.
 . Remove cards from the Element deck according to difficulty: none (easy), 10 (normal), 20 (hard). With expansions, remove 5 more cards per expansion (normal) or 10 more (hard).
-. Take the Milestones of the chosen base set, sort them by stage into 5 face-down piles and shuffle each pile.
+. Take the Milestones of the chosen base set and sort them by stage. Shuffle each stage and draw 6 cards at random: these are the 5 face-down piles. Put the rest back in the box.
 . Reveal a Beginning Milestone: it is the goal of the first chapter. The player who most recently read a manga goes first.
 . Draw the cover together (see below), then the first player plays the first card.
 
@@ -114,7 +116,7 @@ The normal rules apply, with these differences.
 
 === Setup
 
-. Choose the base set and expansions and shuffle the Elements as usual. Draw 5 cards.
+. Choose the base set and expansions and build the Element deck as usual. Draw 5 cards.
 . Remove cards from the Element deck according to difficulty: 10 (easy), 20 (normal), 30 (hard).
 . Prepare the 5 Milestone piles and reveal a Beginning Milestone.
 . *Cover*: turn over the top 3 cards of the Element deck for inspiration and write who the protagonist is and where the story takes place. You need at least the protagonist's name and what they want. Then put the 3 cards back at the bottom of the deck.
@@ -141,7 +143,7 @@ Mischief, embarrassment and tension: hints, blushing, getting interrupted at the
 
 === 🔞 Hentai
 
-Here the scenes are told for real, with no cuts. It's meant for a table of adults who choose it on purpose, and it pairs well with 🔥 Ecchi: Ecchi builds the tension, Hentai releases it. It has 20 Elements instead of 16, because it adds a card type: the *Costume*.
+Here the scenes are told for real, with no cuts. It's meant for a table of adults who choose it on purpose, and it pairs well with 🔥 Ecchi: Ecchi builds the tension, Hentai releases it. It has 100 Elements instead of 80, because it adds a card type: the *Costume*.
 
 A *Costume* is played like a Power: whoever plays it has a character in the story put it on and describes how it changes their attitude.
 
@@ -167,7 +169,7 @@ Try them one at a time; the ones that work become standard.
 . *Interruptions*: Flashback and Sound Effect cards that can be played out of turn to turn the scene around.
 . *Reader poll*: at the end of each chapter, vote for the "best page"; the winner earns popularity points.
 . *More expansions*: 👻 Horror.
-. *Powers in expansions*: add 4 Power cards to each genre expansion.
+. *Powers in expansions*: add 20 Power cards to each genre expansion.
 . *Genre Milestones*: a few Milestones specific to each expansion, to add to the base set piles.
 . *No clean endings* (Seinen): to close a chapter, whoever narrates reaching the Milestone must also say what is lost to get there (a person, a chance, an illusion).
 . *Mid-series break*: at the start of each new season, shuffle half of the discards back into the Element deck, for even longer series.
