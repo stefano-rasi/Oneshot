@@ -46,13 +46,9 @@
         }
     }
 
-    .list-view .deck, .guide-view {
+    .guide-view {
         padding: 0;
 
         box-shadow: none;
-    }
-
-    .list-view .deck {
-        break-inside: avoid;
     }
 }
