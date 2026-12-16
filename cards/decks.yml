@@ -1,5 +1,6 @@
 - id: shonen
   kind: base
+  icon: 🌕
 - id: seinen
   kind: base
   icon: 🌑

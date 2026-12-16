@@ -23,6 +23,14 @@
         flex-direction: row;
     }
 
+    .action-buttons {
+        flex-wrap: nowrap;
+
+        flex-shrink: 0;
+
+        white-space: nowrap;
+    }
+
     .count {
         color: var(--muted);
 

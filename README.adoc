@@ -7,7 +7,7 @@ Gioco cooperativo per 3–6 giocatori, circa 30–45 minuti. Si può giocare anc
 
 Prima di cominciare scegliete il tipo di serie, cioè il set base:
 
-* *Shonen*: avventura, rivali, maestri, poteri, tornei. Si cresce e si vince insieme.
+* *Shonen* 🌕: avventura, rivali, maestri, poteri, tornei. Si cresce e si vince insieme.
 * *Seinen* 🌑: azione e poteri con protagonisti adulti, nemici con le loro ragioni, vittorie che costano qualcosa.
 
 Le regole sono le stesse per entrambi i set, e le espansioni di genere si aggiungono a uno qualsiasi dei due.
@@ -25,12 +25,12 @@ Una carta *Potere* si gioca come le altre: chi la gioca la dà a un personaggio 
 
 == Icone
 
-L'icona serve a riconoscere e separare le carte dopo averle mescolate. Le carte del set Shonen non hanno icona.
+L'icona serve a riconoscere e separare le carte dopo averle mescolate.
 
 [cols="1,3,3",options="header"]
 |===
 | Icona | Set | Tipo
-| – | Shonen | set base
+| 🌕 | Shonen | set base
 | 🌑 | Seinen | set base
 | 🏫 | Scuola | espansione
 | ⚔️ | Combattimento | espansione

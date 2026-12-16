@@ -7,7 +7,7 @@ A cooperative game for 3–6 players, about 30–45 minutes. You can also play a
 
 Before you start, choose the kind of series, that is, the base set:
 
-* *Shonen*: adventure, rivals, mentors, powers, tournaments. You grow and win together.
+* *Shonen* 🌕: adventure, rivals, mentors, powers, tournaments. You grow and win together.
 * *Seinen* 🌑: action and powers with adult protagonists, enemies with their own reasons, victories that come at a cost.
 
 The rules are the same for both sets, and the genre expansions can be added to either one.
@@ -25,12 +25,12 @@ A *Power* card is played like any other: whoever plays it gives it to a characte
 
 == Icons
 
-The icon lets you recognize and separate the cards after shuffling them together. Shonen set cards have no icon.
+The icon lets you recognize and separate the cards after shuffling them together.
 
 [cols="1,3,3",options="header"]
 |===
 | Icon | Set | Kind
-| – | Shonen | base set
+| 🌕 | Shonen | base set
 | 🌑 | Seinen | base set
 | 🏫 | School | expansion
 | ⚔️ | Battle | expansion
