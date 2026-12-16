@@ -65,8 +65,16 @@ module Decks
         }
     end
 
-    def document(name, language)
-        File.read(File.join(ROOT, name, "#{language}.adoc"), encoding: 'UTF-8')
+    def guide(language)
+        read(language == LANGUAGES.first ? 'README.adoc' : "README.#{language}.adoc")
+    end
+
+    def diary(language)
+        read("diary/#{language}.adoc")
+    end
+
+    def read(path)
+        File.read(File.join(ROOT, path), encoding: 'UTF-8')
     end
 
     def load_yaml(path)

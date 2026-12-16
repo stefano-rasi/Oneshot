@@ -1,5 +1,6 @@
 = Oneshot
 :lang: it
+:diary: diary/it.adoc
 
 [.lead]
 Gioco cooperativo per 3–6 giocatori, circa 30–45 minuti. Si può giocare anche da soli: vedi <<solitario>>. Insieme raccontate una storia in stile manga che passa per 5 tappe fisse. Dovete arrivare all'Epilogo prima che finisca il mazzo Elementi, altrimenti l'editor cancella la serie.
@@ -101,7 +102,7 @@ Il mazzo Elementi non si rimescola: più stagioni fate, più è facile che finis
 
 == Tenere traccia della storia
 
-Conviene che qualcuno annoti la storia mentre giocate, anche solo a punti: chi è il protagonista, cosa succede in ogni capitolo, quali promesse e misteri restano aperti. Aiuta a restare coerenti e a ricordare la serie dopo la partita. Potete usare il link:/diary[Diario della serie], un modello da copiare o stampare.
+Conviene che qualcuno annoti la storia mentre giocate, anche solo a punti: chi è il protagonista, cosa succede in ogni capitolo, quali promesse e misteri restano aperti. Aiuta a restare coerenti e a ricordare la serie dopo la partita. Potete usare il link:{diary}[Diario della serie], un modello da copiare o stampare.
 
 Chi chiude un capitolo gli dà anche un titolo, in una frase, come nei manga: ad esempio "Capitolo 3: La promessa sul ponte".
 

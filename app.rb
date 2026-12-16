@@ -14,10 +14,10 @@ helpers do
         @locale ||= Decks.locale(language)
     end
 
-    def document(name)
-        @page = name
+    def document(page, text, attributes = {})
+        @page = page
 
-        @guide = Asciidoctor.convert(Decks.document(name, language), safe: :safe, attributes: {'showtitle' => true})
+        @guide = Asciidoctor.convert(text, safe: :safe, attributes: {'showtitle' => true}.merge(attributes))
 
         slim :guide
     end
@@ -60,9 +60,9 @@ get '/list' do
 end
 
 get '/guide' do
-    document('guide')
+    document('guide', Decks.guide(language), 'diary' => link('/diary'))
 end
 
 get '/diary' do
-    document('diary')
+    document('diary', Decks.diary(language))
 end
