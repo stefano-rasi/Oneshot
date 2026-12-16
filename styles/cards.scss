@@ -1,9 +1,116 @@
 .cards-view {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8mm;
+}
+
+.cards-group {
+    --accent: var(--ink);
+
+    &.element-character { --accent: var(--character); }
+    &.element-place { --accent: var(--place); }
+    &.element-object { --accent: var(--object); }
+    &.element-event { --accent: var(--event); }
+    &.element-power { --accent: var(--power); }
+}
+
+.cards-group-header {
+    gap: 2mm;
+
+    display: flex;
+
+    align-items: baseline;
+
+    margin-bottom: 3mm;
+    padding-bottom: 1.5mm;
+
+    border-bottom: 0.6mm solid var(--accent);
+
+    .cards-group-deck {
+        color: var(--muted);
+
+        font-size: 10pt;
+    }
+
+    .cards-group-label {
+        color: var(--accent);
+
+        font-size: 13pt;
+        font-weight: 700;
+    }
+
+    .cards-group-count {
+        margin-left: auto;
+
+        color: var(--muted);
+
+        font-size: 9pt;
+    }
+}
+
+.cards-group-cards {
     gap: 6mm;
 
     display: grid;
 
     grid-template-columns: repeat(auto-fill, 63mm);
+}
 
-    justify-content: center;
+// Compact view: only header and title, cards as tall as their text.
+// Printing always uses the full card size.
+@media screen {
+    .cards-view.compact {
+        gap: 5mm;
+
+        .cards-group-cards {
+            gap: 3mm;
+
+            align-items: start;
+
+            grid-template-columns: repeat(auto-fill, minmax(50mm, 1fr));
+        }
+
+        .card {
+            width: auto;
+            height: auto;
+
+            padding: 0;
+
+            .card-header {
+                padding: 1.2mm 2.5mm;
+
+                border-width: 0;
+
+                border-radius: var(--radius) var(--radius) 0 0;
+
+                .card-label {
+                    font-size: 7pt;
+                }
+
+                .card-icon {
+                    font-size: 9pt;
+                }
+            }
+
+            .card-body {
+                padding: 2.5mm 3mm;
+
+                border-width: 0;
+
+                background-image: none;
+            }
+
+            .card-title {
+                padding: 0;
+
+                font-size: 11pt;
+            }
+
+            .card-footer {
+                display: none;
+            }
+        }
+    }
 }

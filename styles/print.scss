@@ -18,10 +18,21 @@
     }
 
     // 3 × 3 cards per A4 page, touching, ready to cut.
+    // Groups are only for the screen: in print the cards flow in one grid.
     .cards-view {
         gap: 0;
 
+        display: grid;
+
         grid-template-columns: repeat(3, 63mm);
+
+        .cards-group, .cards-group-cards {
+            display: contents;
+        }
+
+        .cards-group-header {
+            display: none;
+        }
 
         .card {
             box-shadow: none;

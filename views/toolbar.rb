@@ -20,6 +20,8 @@ class ToolbarView
             HTML.div 'action-buttons' do
                 HTML.span 'count', text: @app.cards.size.to_s
 
+                button(@app.locale['compact'], @app.compact) { @app.toggle_compact }
+
                 button(@app.locale['print']) { Window.print }
             end
         end
