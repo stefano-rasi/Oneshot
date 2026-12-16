@@ -58,7 +58,7 @@
     grid-template-columns: repeat(auto-fill, 63mm);
 }
 
-// Compact view: only header and title, cards as tall as their text.
+// Compact view: only header and title, cards as tall as the tallest in their row.
 // Printing always uses the full card size.
 @media screen {
     .cards-view.compact {
@@ -66,8 +66,6 @@
 
         .cards-group-cards {
             gap: 3mm;
-
-            align-items: start;
 
             grid-template-columns: repeat(auto-fill, minmax(50mm, 1fr));
         }
@@ -98,8 +96,6 @@
                 padding: 2.5mm 3mm;
 
                 border-width: 0;
-
-                background-image: none;
             }
 
             .card-title {

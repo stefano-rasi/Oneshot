@@ -9,7 +9,8 @@ require_relative 'lib/decks'
 
 JAVASCRIPT = {}
 
-set :views, 'templates'
+set :root, File.expand_path('..', __dir__)
+set :views, File.join(__dir__, 'templates')
 
 helpers do
     def language
@@ -52,9 +53,7 @@ end
 get '/guide' do
     @page = 'guide'
 
-    text = File.read("guide/#{language}.adoc", encoding: 'UTF-8')
-
-    @guide = Asciidoctor.convert(text, safe: :safe, attributes: {'showtitle' => true})
+    @guide = Asciidoctor.convert(Decks.guide(language), safe: :safe, attributes: {'showtitle' => true})
 
     slim :guide
 end
@@ -62,14 +61,14 @@ end
 get '/app.js' do
     content_type 'application/javascript'
 
-    files = Dir['views/**/*.rb', 'lib/view/**/*.rb']
+    files = Dir[File.join(__dir__, '{views,lib/view}', '**', '*.rb')]
 
     version = files.map { |file| [file, File.mtime(file)] }
 
     if JAVASCRIPT[:version] != version
         builder = Opal::Builder.new
 
-        builder.append_paths('.')
+        builder.append_paths(__dir__)
 
         builder.build('opal')
         builder.build('views/app.rb')
