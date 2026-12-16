@@ -17,7 +17,6 @@ kinds:
   expansion: Expansion
 pages:
   cards: Cards
-  list: List
   guide: Guide
   diary: Diary
 milestone: Milestone

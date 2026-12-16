@@ -51,14 +51,6 @@ get '/cards' do
     slim :cards
 end
 
-get '/list' do
-    @page = 'list'
-
-    @decks = Decks.all(language)
-
-    slim :list
-end
-
 get '/guide' do
     document('guide')
 end
