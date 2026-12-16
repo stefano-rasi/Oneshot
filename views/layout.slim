@@ -13,7 +13,7 @@ html lang=language
   body class="page-#{@page}"
     nav.nav-view
       .nav-pages
-        - ['cards', 'guide', 'diary'].each do |page|
+        - ['cards', 'guide'].each do |page|
           a class=('selected' if page == @page) href=link("/#{page}")
             = locale['pages'][page]
 

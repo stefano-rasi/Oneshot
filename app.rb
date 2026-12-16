@@ -52,9 +52,5 @@ get '/cards' do
 end
 
 get '/guide' do
-    document('guide', Decks.guide(language), 'diary' => link('/diary'))
-end
-
-get '/diary' do
-    document('diary', Decks.diary(language))
+    document('guide', Decks.guide(language))
 end
