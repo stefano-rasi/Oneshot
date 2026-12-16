@@ -19,8 +19,8 @@ pages:
   cards: Carte
   guide: Guida
   harness: Simulatore
-milestone: Milestone
-milestones: Milestone
+milestone: Traguardo
+milestones: Traguardi
 elements: Elementi
 all: Tutti
 compact: Compatta
@@ -50,7 +50,7 @@ harness:
   chapter: Capitolo
   deck: Mazzo
   cover: Copertina
-  milestone: Milestone
+  milestone: Traguardo
   editor: Richiesta dell'editor
   setup: "Mazzo Elementi: %{deck} carte (%{removed} tolte per la difficoltà)"
   discard: scarta
@@ -59,7 +59,7 @@ harness:
   vote_no: vota no
   rejected: Proposta respinta, si continua
   season_completed: "Stagione %{season} completata"
-  chooses: sceglie la prossima Milestone
+  chooses: sceglie il prossimo Traguardo
   renew_yes: vuole rinnovare la serie
   renew_no: vuole chiudere la serie
   cancelled: Il mazzo Elementi è finito, l'editor cancella la serie

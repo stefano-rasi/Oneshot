@@ -19,8 +19,8 @@ pages:
   cards: Cards
   guide: Guide
   harness: Simulator
-milestone: Milestone
-milestones: Milestones
+milestone: Goal
+milestones: Goals
 elements: Elements
 all: All
 compact: Compact
@@ -50,7 +50,7 @@ harness:
   chapter: Chapter
   deck: Deck
   cover: Cover
-  milestone: Milestone
+  milestone: Goal
   editor: Editor's request
   setup: "Element deck: %{deck} cards (%{removed} removed for difficulty)"
   discard: discards
@@ -59,7 +59,7 @@ harness:
   vote_no: votes no
   rejected: Proposal rejected, play goes on
   season_completed: "Season %{season} completed"
-  chooses: chooses the next Milestone
+  chooses: chooses the next Goal
   renew_yes: wants to renew the series
   renew_no: wants to end the series
   cancelled: The Element deck ran out, the editor cancels the series

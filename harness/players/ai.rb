@@ -173,7 +173,7 @@ class AiPlayer
         <<~PROMPT
             You are #{game.players[player]['name']}, a player of Oneshot, a cooperative storytelling card game in manga style. #{table}
 
-            Play well: tell a coherent, surprising and moving story together, follow the current Milestone, use the Element cards in a way that fits, and reach the Epilogue before the Element deck runs out.
+            Play well: tell a coherent, surprising and moving story together, follow the current Goal, use the Element cards in a way that fits, and reach the Epilogue before the Element deck runs out.
 
             Write all story text in #{LANGUAGES[state['language']]}. Keep each contribution short: one to three sentences that continue the story from where it is. Titles are short.
 
@@ -197,7 +197,7 @@ class AiPlayer
         lines << "Base set: #{state['base']}. Expansions: #{state['expansions'].empty? ? 'none' : state['expansions'].join(', ')}. Difficulty: #{state['difficulty']}."
         lines << "Season #{state['season']}, chapter #{state['chapter']}, stage: #{locale['stages'][Game::STAGES[state['stage']]]}. Seasons completed: #{state['seasons_completed']}."
         lines << "Cards left in the Element deck: #{state['deck'].size}."
-        lines << "Current Milestone: #{state['milestone']['text']}" if state['milestone']
+        lines << "Current Goal: #{state['milestone']['text']}" if state['milestone']
         lines << "Editor's request for this chapter: #{card(state['editor'], locale)}" if state['editor']
         lines << ''
         lines << 'The story so far:'
@@ -221,7 +221,7 @@ class AiPlayer
 
             case entry['kind']
             when 'cover' then "[Cover] #{name}: #{entry['text']}"
-            when 'chapter' then "\n## Season #{entry['season']}, chapter #{entry['chapter']} (#{locale['stages'][entry['stage']]}). Milestone: #{entry['card']['text']}"
+            when 'chapter' then "\n## Season #{entry['season']}, chapter #{entry['chapter']} (#{locale['stages'][entry['stage']]}). Goal: #{entry['card']['text']}"
             when 'play' then "#{name} plays #{card(entry['card'], locale)}#{' (editor request)' if entry['editor']}: #{entry['text']}"
             when 'discard' then "#{name} discards a card and draws."
             when 'draw' then "#{name} draws a card."
@@ -230,7 +230,7 @@ class AiPlayer
             when 'rejected' then 'The proposal is rejected; play goes on.'
             when 'closed' then "Chapter closed: \"#{entry['title']}\"."
             when 'season_completed' then "Season #{entry['season']} completed."
-            when 'milestone' then "#{name} chooses the next Milestone: #{entry['card']['text']}#{" — #{entry['text']}" if entry['text']}"
+            when 'milestone' then "#{name} chooses the next Goal: #{entry['card']['text']}#{" — #{entry['text']}" if entry['text']}"
             when 'renew' then "#{name} votes #{entry['renew'] ? 'to renew' : 'to stop'}#{": #{entry['text']}" if entry['text']}"
             when 'cancelled' then 'The Element deck is empty: the editor cancels the series.'
             end
@@ -272,7 +272,7 @@ class AiPlayer
         when 'milestone'
             choices = request['choices'].each_with_index.map { |choice, index| "#{index}: #{choice['text']}" }
 
-            text = "Choose the next Milestone:\n#{choices.join("\n")}\nAnswer with {\"choice\": the index, \"text\": ...}"
+            text = "Choose the next Goal:\n#{choices.join("\n")}\nAnswer with {\"choice\": the index, \"text\": ...}"
 
             request['new_season'] ? "#{text}; \"text\" opens the new season in one sentence." : "#{text}; leave \"text\" empty."
         when 'season'
