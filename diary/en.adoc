@@ -1,0 +1,86 @@
+= Series diary
+:lang: en
+
+[.lead]
+Copy or print it at the start of the game and fill it in as you play. A few words per point are enough: it is there to remember the story, not to rewrite it.
+
+*Series title:* +
+*Date:* +
+*Players:* +
+*Base set and expansions:*
+
+== Cover
+
+* *Protagonist:*
+* *What they want:*
+* *Other details:*
+
+== Chapters
+
+Copy this section again for each new season.
+
+=== 1. Beginning
+
+* *Milestone:*
+* *Chapter title:*
+* *What happened:*
+** {nbsp}
+** {nbsp}
+** {nbsp}
+
+=== 2. Incident
+
+* *Milestone:*
+* *Chapter title:*
+* *What happened:*
+** {nbsp}
+** {nbsp}
+** {nbsp}
+
+=== 3. Turning Point
+
+* *Milestone:*
+* *Chapter title:*
+* *What happened:*
+** {nbsp}
+** {nbsp}
+** {nbsp}
+
+=== 4. Climax
+
+* *Milestone:*
+* *Chapter title:*
+* *What happened:*
+** {nbsp}
+** {nbsp}
+** {nbsp}
+
+=== 5. Epilogue
+
+* *Milestone:*
+* *Chapter title:*
+* *What happened:*
+** {nbsp}
+** {nbsp}
+** {nbsp}
+
+== Characters and places
+
+Who appeared and where, one line each.
+
+* {nbsp}
+* {nbsp}
+* {nbsp}
+
+== Loose threads
+
+Promises, secrets and mysteries still open. Cross them out when the story closes them.
+
+* {nbsp}
+* {nbsp}
+* {nbsp}
+
+== How it ended
+
+* *Result:* seasons completed ___ / series ended / series cancelled
+* *Last page:*

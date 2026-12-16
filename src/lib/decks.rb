@@ -16,28 +16,23 @@ module Decks
         load_yaml("locales/#{language}.yml")
     end
 
-    # Each deck is a folder in cards: deck.yml has kind, order and icon,
-    # <language>.yml has the name and the card texts.
+    # cards/decks.yml lists the decks in order with kind and icon;
+    # cards/<deck>/<language>.yml has the name and the card texts.
     def all(language)
-        decks = Dir[File.join(ROOT, 'cards', '*', 'deck.yml')].map do |path|
-            id = File.basename(File.dirname(path))
-
-            deck = load_yaml("cards/#{id}/deck.yml")
-            texts = load_yaml("cards/#{id}/#{language}.yml")
+        load_yaml('cards/decks.yml').map do |deck|
+            texts = load_yaml("cards/#{deck['id']}/#{language}.yml")
 
             deck.merge(
-                'id' => id,
                 'name' => texts['name'],
                 'milestones' => texts['milestones'] || {},
                 'elements' => texts['elements'] || {}
             )
         end
-
-        decks.sort_by { |deck| [deck['order'] || Float::INFINITY, deck['id']] }
     end
 
-    def guide(language)
-        File.read(File.join(ROOT, 'guide', "#{language}.adoc"), encoding: 'UTF-8')
+    # An AsciiDoc document with one file per language, like guide/it.adoc.
+    def document(name, language)
+        File.read(File.join(ROOT, name, "#{language}.adoc"), encoding: 'UTF-8')
     end
 
     def load_yaml(path)

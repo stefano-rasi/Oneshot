@@ -9,7 +9,7 @@ html lang=language
     nav.nav-view
       .nav-title Oneshot
       .nav-pages
-        - ['cards', 'list', 'guide'].each do |page|
+        - ['cards', 'list', 'guide', 'diary'].each do |page|
           a class=('selected' if page == @page) href=link("/#{page}") = locale['pages'][page]
       .nav-languages
         - Decks::LANGUAGES.each do |code|

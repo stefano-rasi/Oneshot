@@ -2,39 +2,69 @@
 :lang: en
 
 [.lead]
-A cooperative game for 3–6 players, about 30–45 minutes. Together you tell a story in the style of an adventure shonen manga (journeys, rivals, mentors, powers, tournaments) that passes through 5 fixed stages. You must reach the Epilogue before the Element deck runs out, or the editor cancels the series.
+A cooperative game for 3–6 players, about 30–45 minutes. You can also play alone: see <<solo>>. Together you tell a manga-style story that passes through 5 fixed stages. You must reach the Epilogue before the Element deck runs out, or the editor cancels the series.
+
+Before you start, choose the kind of series, that is, the base set:
+
+* *Shonen*: adventure, rivals, mentors, powers, tournaments. You grow and win together.
+* *Seinen* 🌑: action and powers with adult protagonists, enemies with their own reasons, victories that come at a cost.
+
+The rules are the same for both sets, and the genre expansions can be added to either one.
 
 == Components
 
-* *Milestone deck*: 30 neutral cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
-* *Core Element deck*: 50 cards with no icon, in 5 types (Character, Place, Object, Event, Power), 10 of each.
-* *Genre expansions*: 16 Elements each (4 per type, no Powers for now). Every card carries the icon of its genre.
+Each base set contains:
+
+* *Milestone deck*: 30 cards, 6 for each of the 5 stages (Beginning, Incident, Turning Point, Climax, Epilogue).
+* *Element deck*: 50 cards in 5 types (Character, Place, Object, Event, Power), 10 of each.
+
+Separately there are the *genre expansions*: 16 Elements each (4 per type, no Powers for now). Every card carries the icon of its genre.
 
 A *Power* card is played like any other: whoever plays it gives it to a character in the story (new or already present) and describes how it shows itself.
 
-== Genre icons
+== Icons
 
-The icon lets you recognize and separate the cards after shuffling them together. Core deck cards have no icon.
+The icon lets you recognize and separate the cards after shuffling them together. Shonen set cards have no icon.
 
-[cols="1,4",options="header"]
+[cols="1,3,3",options="header"]
 |===
-| Icon | Genre
-| 🏫 | School
-| ⚔️ | Battle
-| 🐉 | Isekai
-| 💕 | Romance
+| Icon | Set | Kind
+| – | Shonen | base set
+| 🌑 | Seinen | base set
+| 🏫 | School | expansion
+| ⚔️ | Battle | expansion
+| 🐉 | Isekai | expansion
+| 💕 | Romance | expansion
+| 🔥 | Ecchi | adult expansion
+| 🔞 | Hentai | adult expansion
 |===
 
 == Setup
 
-. Choose your expansions:
-** *core only*: 50 Elements;
-** *core + 1 expansion*: 66 Elements;
-** *core + 2 expansions*: 82 Elements, for example School + Battle.
+. Choose the base set (Shonen or Seinen) and your expansions:
+** *base set only*: 50 Elements;
+** *base set + 1 expansion*: 66 Elements;
+** *base set + 2 expansions*: 82 Elements, for example School + Battle.
 . Shuffle the chosen Elements together. Each player draws 5 cards.
 . Remove cards from the Element deck according to difficulty: none (easy), 10 (normal), 20 (hard). With expansions, remove 5 more cards per expansion (normal) or 10 more (hard).
-. Sort the Milestones by stage into 5 face-down piles and shuffle each pile.
+. Take the Milestones of the chosen base set, sort them by stage into 5 face-down piles and shuffle each pile.
 . Reveal a Beginning Milestone: it is the goal of the first chapter. The player who most recently read a manga goes first.
+. Draw the cover together (see below), then the first player plays the first card.
+
+== The cover
+
+Before the first turn, decide together who the protagonist is and where the story takes place. Starting with the first player and going clockwise, each player adds *one detail* in a single sentence. Some ideas:
+
+* the protagonist's name;
+* what they do for a living;
+* what they want more than anything;
+* a flaw or a fear;
+* where they live;
+* the era or the world the story takes place in;
+* an important person in their life;
+* a secret.
+
+Go around at least once, then keep going until the table feels like starting. Before you begin, at least the protagonist's name and what they want must have been said. Nobody can contradict a detail already given, and the cover must leave room for the Beginning Milestone, not give it away.
 
 == A chapter
 
@@ -46,14 +76,87 @@ The icon lets you recognize and separate the cards after shuffling them together
 
 == End of the game
 
-* *Victory*: you close the Epilogue chapter. The series is a hit.
-* *Defeat*: the Element deck runs out first. The editor cancels the series.
+A series is made of one or more *seasons*. Each season runs from the Beginning to the Epilogue.
+
+When you close the Epilogue chapter, the season is a hit and the table chooses:
+
+* *end the series*: you win, and the story ends here;
+* *renew it for another season*: the story goes on (see below).
+
+If the Element deck runs out in the middle of a season, the editor cancels the series. The player whose turn it is quickly tells a cut-short ending, in a few sentences. Seasons already completed are still a hit: the result of the game is the number of completed seasons.
+
+== A new season
+
+. Decide how much time has passed since the previous season. The protagonist and the world are the same, but they may have changed.
+. Whoever closed the Epilogue draws 2 Beginning Milestones, chooses one and reveals it. The other goes to the bottom of its pile.
+. Everyone draws back up to 5 cards and play resumes with the normal rules, starting with the player to the left of whoever closed it.
+
+The Element deck is not reshuffled: the more seasons you play, the more likely it is to run out before the Epilogue. Each Milestone pile has 6 cards, so a series can last up to 6 seasons.
 
 == Common sense rules
 
 * The story must stay consistent with what has already been told.
 * A card can be used freely or as a metaphor, as long as the table agrees.
 * When in doubt, the majority decides; on a tie, the player whose turn it is decides.
+
+== Keeping track of the story
+
+It helps if someone takes notes on the story while you play, even just as bullet points: who the protagonist is, what happens in each chapter, which promises and mysteries are still open. It helps you stay consistent and remember the series after the game. You can use the link:/diary?lang=en[Series diary], a template to copy or print.
+
+Whoever closes a chapter also gives it a title, in one sentence, as in manga: for example "Chapter 3: The promise on the bridge".
+
+[[solo]]
+== Solo game
+
+Alone there is no table, and your opponent becomes the editor: every chapter, they force an element into your story. It's best to write the story in a notebook, like a diary, rather than tell it out loud.
+
+The normal rules apply, with these differences.
+
+=== Setup
+
+. Choose the base set and expansions and shuffle the Elements as usual. Draw 5 cards.
+. Remove cards from the Element deck according to difficulty: 10 (easy), 20 (normal), 30 (hard).
+. Prepare the 5 Milestone piles and reveal a Beginning Milestone.
+. *Cover*: turn over the top 3 cards of the Element deck for inspiration and write who the protagonist is and where the story takes place. You need at least the protagonist's name and what they want. Then put the 3 cards back at the bottom of the deck.
+
+=== A chapter
+
+. At the start of the chapter, turn over the top card of the Element deck and place it next to the Milestone: it is the *editor's request*.
+. Each turn you play a card from your hand or the editor's request, and write 1–3 sentences of story that use it. If you can't or don't want to play, discard a card and draw one.
+. You may write how the story reaches the Milestone once you have played at least 3 cards in the chapter, including the editor's request. The chapter ends.
+. Draw 2 Milestones from the next stage, choose one and reveal it. The other goes to the bottom of its pile.
+. Draw back up to 5 cards.
+
+Instead of the table, you judge whether a card is used well. If you catch yourself cheating, raise the difficulty.
+
+=== End of the game
+
+As in the normal game, seasons included: each Epilogue you close is a successful season, and if the Element deck runs out in the middle of a season, the editor cancels the series.
+
+== Adult expansions
+
+=== 🔥 Ecchi
+
+Mischief, embarrassment and tension: hints, blushing, getting interrupted at the best moment. Nothing explicit. It works with both base sets: with Shonen it becomes a comedy, with Seinen a game of seduction between adults.
+
+=== 🔞 Hentai
+
+Here the scenes are told for real, with no cuts. It's meant for a table of adults who choose it on purpose, and it pairs well with 🔥 Ecchi: Ecchi builds the tension, Hentai releases it. It has 20 Elements instead of 16, because it adds a card type: the *Costume*.
+
+A *Costume* is played like a Power: whoever plays it has a character in the story put it on and describes how it changes their attitude.
+
+* While wearing it, the character stays in role: they talk, move and desire as the costume suggests.
+* A character wears only one Costume at a time. If they receive another, the first one ends up on the floor.
+* When the costume comes off in the story, the character goes back to being themselves. Tell what is left of the role they just played.
+
+=== Table rules
+
+They apply to both expansions:
+
+* All the characters involved are adults. That's why 🔥 Ecchi and 🔞 Hentai are not combined with 🏫 School.
+* Before starting, anyone can say what they don't want in the story. No need to explain why.
+* At any moment, anyone can say *"fade out"*: the scene skips ahead and picks up the next day.
+* With 🔞 Hentai, everything in the story is consensual. A character can say no, and that no is respected.
 
 == Variants to try
 
@@ -65,4 +168,6 @@ Try them one at a time; the ones that work become standard.
 . *Reader poll*: at the end of each chapter, vote for the "best page"; the winner earns popularity points.
 . *More expansions*: 👻 Horror.
 . *Powers in expansions*: add 4 Power cards to each genre expansion.
-. *Genre Milestones*: a few Milestones specific to each expansion, to add to the neutral piles.
+. *Genre Milestones*: a few Milestones specific to each expansion, to add to the base set piles.
+. *No clean endings* (Seinen): to close a chapter, whoever narrates reaching the Milestone must also say what is lost to get there (a person, a chance, an illusion).
+. *Mid-series break*: at the start of each new season, shuffle half of the discards back into the Element deck, for even longer series.

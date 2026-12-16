@@ -21,6 +21,14 @@ helpers do
         @locale ||= Decks.locale(language)
     end
 
+    def document(name)
+        @page = name
+
+        @guide = Asciidoctor.convert(Decks.document(name, language), safe: :safe, attributes: {'showtitle' => true})
+
+        slim :guide
+    end
+
     def link(path, language = self.language)
         language == Decks::LANGUAGES.first ? path : "#{path}?lang=#{language}"
     end
@@ -51,11 +59,11 @@ get '/list' do
 end
 
 get '/guide' do
-    @page = 'guide'
+    document('guide')
+end
 
-    @guide = Asciidoctor.convert(Decks.guide(language), safe: :safe, attributes: {'showtitle' => true})
-
-    slim :guide
+get '/diary' do
+    document('diary')
 end
 
 get '/app.js' do
