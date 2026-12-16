@@ -1,5 +1,6 @@
 = Oneshot
 :lang: en
+:names: names.yml
 
 [.lead]
 A cooperative game for 3–6 players, about 30–45 minutes. You can also play alone: see <<solo>>. Together you tell a manga-style story that passes through 5 fixed stages. You must reach the Epilogue before the Element deck runs out, or the editor cancels the series.
@@ -108,6 +109,10 @@ The Element deck is not reshuffled: the more seasons you play, the more likely i
 It helps if someone takes notes on the story while you play, even just as bullet points: who the protagonist is, what happens in each chapter, which promises and mysteries are still open. It helps you stay consistent and remember the series after the game.
 
 Whoever closes a chapter also gives it a title, in one sentence, as in manga: for example "Chapter 3: The promise on the bridge".
+
+== Names
+
+When a character enters the scene and no name comes to mind, roll three six-sided dice on the link:{names}[name tables]: the first two give the row (for example 3 and 5 make 35), the third the column. Roll once for the first name and once for the surname. With the 🐉 Isekai expansion, use the fantasy tables for anyone born in the other world.
 
 [[solo]]
 == Solo game

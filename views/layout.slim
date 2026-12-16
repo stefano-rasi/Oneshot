@@ -13,13 +13,13 @@ html lang=language
   body class="page-#{@page}"
     nav.nav-view
       .nav-pages
-        - ['cards', 'guide', 'harness'].each do |page|
+        - ['cards', 'guide', 'names', 'harness'].each do |page|
           a class=('selected' if page == @page) href=link("/#{page}")
             = locale['pages'][page]
 
       .nav-languages
         - Decks::LANGUAGES.each do |code|
-          a class=('selected' if code == language) href=link(@path || "/#{@page}", code, deck: @deck_id, compact: @compact)
+          a class=('selected' if code == language) href=link(@path || "/#{@page}", code, deck: @deck_id, set: @set_id, compact: @compact)
             = code.upcase
 
     main

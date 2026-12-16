@@ -65,6 +65,10 @@ module Decks
         }
     end
 
+    def names()
+        load_yaml('names.yml')
+    end
+
     def guide(language)
         read(language == LANGUAGES.first ? 'README.adoc' : "README.#{language}.adoc")
     end

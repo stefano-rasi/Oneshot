@@ -1,5 +1,6 @@
 = Oneshot
 :lang: it
+:names: names.yml
 
 [.lead]
 Gioco cooperativo per 3–6 giocatori, circa 30–45 minuti. Si può giocare anche da soli: vedi <<solitario>>. Insieme raccontate una storia in stile manga che passa per 5 tappe fisse. Dovete arrivare all'Epilogo prima che finisca il mazzo Elementi, altrimenti l'editor cancella la serie.
@@ -108,6 +109,10 @@ Il mazzo Elementi non si rimescola: più stagioni fate, più è facile che finis
 Conviene che qualcuno annoti la storia mentre giocate, anche solo a punti: chi è il protagonista, cosa succede in ogni capitolo, quali promesse e misteri restano aperti. Aiuta a restare coerenti e a ricordare la serie dopo la partita.
 
 Chi chiude un capitolo gli dà anche un titolo, in una frase, come nei manga: ad esempio "Capitolo 3: La promessa sul ponte".
+
+== Nomi
+
+Quando entra in scena un personaggio e non vi viene un nome, tirate tre dadi a sei facce sulle link:{names}[tabelle dei nomi]: i primi due indicano la riga (ad esempio 3 e 5 fanno 35), il terzo la colonna. Tirate una volta per il nome e una per il cognome. Con l'espansione 🐉 Isekai usate le tabelle fantasy per chi è nato nell'altro mondo.
 
 [[solitario]]
 == Partita in solitario

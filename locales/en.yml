@@ -19,6 +19,7 @@ pages:
   cards: Cards
   guide: Guide
   harness: Simulator
+  names: Names
 milestone: Goal
 milestones: Goals
 elements: Elements
@@ -71,3 +72,9 @@ harness:
     closed: Series ended
     cancelled: Series cancelled
   seasons: Seasons completed
+names:
+  japanese: Japanese
+  fantasy: Fantasy
+  male: Male names
+  female: Female names
+  surname: Surnames

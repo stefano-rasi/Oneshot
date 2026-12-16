@@ -19,6 +19,7 @@ pages:
   cards: Carte
   guide: Guida
   harness: Simulatore
+  names: Nomi
 milestone: Traguardo
 milestones: Traguardi
 elements: Elementi
@@ -71,3 +72,9 @@ harness:
     closed: Serie chiusa
     cancelled: Serie cancellata
   seasons: Stagioni completate
+names:
+  japanese: Giapponesi
+  fantasy: Fantasy
+  male: Nomi maschili
+  female: Nomi femminili
+  surname: Cognomi
