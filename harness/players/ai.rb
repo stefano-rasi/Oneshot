@@ -38,7 +38,7 @@ class AiPlayer
             'usage' => {'include' => true},
             'response_format' => {
                 'type' => 'json_schema',
-                'json_schema' => {'name' => request['kind'], 'strict' => true, 'schema' => schema(request['kind'])}
+                'json_schema' => {'name' => request['kind'], 'strict' => true, 'schema' => schema(request)}
             }
         }
 
@@ -135,15 +135,25 @@ class AiPlayer
         end
     end
 
-    def schema(kind)
-        properties = case kind
+    def actions(options)
+        {
+            'play' => !options['play'].empty?,
+            'play_editor' => options['editor'],
+            'discard' => options['discard'],
+            'draw' => options['draw'],
+            'close' => options['close']
+        }.select { |_, allowed| allowed }.keys
+    end
+
+    def schema(request)
+        properties = case request['kind']
         when 'cover'
             {'text' => string, 'inspiration' => {'type' => 'array', 'items' => {'type' => 'integer'}}}
         when 'ending'
             {'text' => string}
         when 'turn'
             {
-                'action' => {'type' => 'string', 'enum' => ['play', 'play_editor', 'discard', 'draw', 'close']},
+                'action' => {'type' => 'string', 'enum' => actions(request['options'])},
                 'card' => {'type' => 'integer'},
                 'title' => string,
                 'text' => string
