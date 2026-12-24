@@ -7,6 +7,12 @@ class AiPlayer
 
     URL = 'https://openrouter.ai/api/v1/chat/completions'
 
+    # Where each provider's OpenAI-compatible endpoint is, and which settings (environment or .env) override it.
+    PROVIDERS = {
+        'openrouter' => {'url' => URL, 'url_setting' => 'AI_API_URL', 'key_setting' => 'AI_API_KEY'},
+        'lmstudio' => {'url' => 'http://localhost:1234/v1/chat/completions', 'url_setting' => 'LMSTUDIO_URL', 'model_setting' => 'LMSTUDIO_MODEL'}
+    }
+
     LANGUAGES = {'it' => 'Italian', 'en' => 'English'}
 
     GUIDES = {'it' => 'README.adoc', 'en' => 'README.en.adoc'}
@@ -22,34 +28,38 @@ class AiPlayer
     end
 
     def decide(game, request)
-        key = setting('AI_API_KEY')
+        name = @model['provider'] || 'openrouter'
 
-        raise Error, 'AI_API_KEY is not set' if key.nil? || key.empty?
+        provider = PROVIDERS[name] || raise(Error, "unknown provider #{name}")
 
-        messages = [
-            {'role' => 'system', 'content' => system_prompt(game, request['player'])},
-            {'role' => 'user', 'content' => user_prompt(game, request)}
-        ]
+        key = setting(provider['key_setting']) if provider['key_setting']
+
+        raise Error, "#{provider['key_setting']} is not set" if provider['key_setting'] && (key.nil? || key.empty?)
+
+        model = (setting(provider['model_setting']) if provider['model_setting']) || @model['model']
+
+        messages = messages(game, request)
 
         body = {
-            'model' => @model['model'],
+            'model' => model,
             'messages' => messages,
             'max_tokens' => 4000,
-            'usage' => {'include' => true},
             'response_format' => {
                 'type' => 'json_schema',
                 'json_schema' => {'name' => request['kind'], 'strict' => true, 'schema' => schema(request)}
             }
         }
 
+        body['usage'] = {'include' => true} if name == 'openrouter'
+
         started = Time.now
 
-        response = post(key, body)
+        response = post(setting(provider['url_setting']) || provider['url'], key, body)
 
         content = response.dig('choices', 0, 'message', 'content')
 
         @exchange = {
-            'model' => @model['model'],
+            'model' => model,
             'kind' => request['kind'],
             'player' => request['player'],
             'messages' => messages,
@@ -61,6 +71,13 @@ class AiPlayer
         raise Error, 'empty response' if content.nil? || content.strip.empty?
 
         action(request, parse(content))
+    end
+
+    def messages(game, request)
+        [
+            {'role' => 'system', 'content' => system_prompt(game, request['player'])},
+            {'role' => 'user', 'content' => user_prompt(game, request)}
+        ]
     end
 
     def setting(name)
@@ -79,8 +96,8 @@ class AiPlayer
         nil
     end
 
-    def post(key, body)
-        url = URI(setting('AI_API_URL') || URL)
+    def post(url, key, body)
+        url = URI(url)
 
         http = Net::HTTP.new(url.host, url.port)
 
@@ -90,7 +107,7 @@ class AiPlayer
 
         post = Net::HTTP::Post.new(url)
 
-        post['Authorization'] = "Bearer #{key}"
+        post['Authorization'] = "Bearer #{key}" if key
         post['Content-Type'] = 'application/json'
         post['X-Title'] = 'Oneshot'
 
@@ -174,9 +191,15 @@ class AiPlayer
     end
 
     def system_prompt(game, player)
-        state = game.state
+        "#{intro(game, player)}\nThese are the rules of the game:\n\n#{guide(game)}\n"
+    end
 
-        guide = File.read(File.join(__dir__, '..', '..', GUIDES[state['language']]), encoding: 'UTF-8').split(STOP).first
+    def guide(game)
+        File.read(File.join(__dir__, '..', '..', GUIDES[game.state['language']]), encoding: 'UTF-8').split(STOP).first
+    end
+
+    def intro(game, player)
+        state = game.state
 
         others = game.players.each_with_index.reject { |_, index| index == player }.map { |other, _| other['name'] }
 
@@ -190,10 +213,6 @@ class AiPlayer
             Write all story text in #{LANGUAGES[state['language']]}. Keep each contribution short: one to three sentences that continue the story from where it is. Titles are short.
 
             Answer only with the JSON object that is asked for.
-
-            These are the rules of the game:
-
-            #{guide}
         PROMPT
     end
 

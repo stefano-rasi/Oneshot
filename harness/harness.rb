@@ -3,6 +3,7 @@ require 'yaml'
 require_relative 'game'
 require_relative 'players/random'
 require_relative 'players/ai'
+require_relative 'players/agent'
 
 module Harness
     extend self
@@ -29,6 +30,7 @@ module Harness
         case model['type']
         when 'random' then RandomPlayer.new
         when 'ai' then AiPlayer.new(model)
+        when 'agent' then AgentPlayer.new(model)
         end
     end
 
@@ -102,11 +104,16 @@ module Harness
 
                 flag
             end
+        rescue AgentPlayer::Stopped
         rescue StandardError => error
             warn "#{id}: #{error.class}: #{error.message}"
         ensure
             LOCK.synchronize { RUNNING.delete(id) }
         end
+    end
+
+    def stopping?(id)
+        LOCK.synchronize { RUNNING[id] }
     end
 
     def stop(id, flag = true)

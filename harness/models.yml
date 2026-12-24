@@ -13,6 +13,20 @@
   name: Haiku 5.5
   model: anthropic/claude-haiku-5.5
 
+- id: lmstudio
+  type: ai
+  provider: lmstudio
+  name: LM Studio
+  model: qwen4-35b-a3b
+
+- id: copilot
+  type: agent
+  name: Copilot
+
+- id: cline
+  type: agent
+  name: Cline
+
 - id: random
   type: random
   name: Random
